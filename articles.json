@@ -1,118 +1,650 @@
 [
   {
-    "slug":"ai-workflow-project-checklist",
-    "title":"Turn a messy project brief into an actionable checklist with AI",
-    "category":"AI workflows",
-    "date":"2026-12-25",
-    "minutes":5,
-    "color":"violet",
-    "visual":"01 / PLAN\nBRIEF → ACTION",
-    "excerpt":"A repeatable workflow for turning scattered requirements into clear deliverables, questions and review checkpoints.",
-    "body":[
-      ["intro","A brief that arrives in a long email or a series of messages is not automatically a plan. Before a project can move forward, someone needs to separate confirmed requirements, open questions, deliverables and constraints. An AI assistant can help organize that work, provided you supply the right context and verify the result."],
-      ["h2","Start with sanitized project information"],
-      ["p","Remove confidential client names, addresses, unpublished rates, credentials and personal data. Replace them with neutral labels such as Client A or Project B. If your employer or client prohibits sharing project information with external tools, use a fictional example instead. An AI tool is not a substitute for permission to disclose data."],
-      ["h2","Use a structured prompt"],
-      ["p","Describe the deliverable, audience, format and constraints. OpenAI's prompt-writing guidance emphasizes clear instructions, useful context and reviewing or refining the output. This makes a structured prompt a better starting point than a vague request to make a plan."],
-      ["code","Organize the following fictional project brief.\n\nReturn five sections: confirmed requirements, missing information, deliverables, dependencies, and a review checklist.\n\nDo not invent dates, fees, specifications or approvals. Mark uncertainty as a question. Separate facts from suggestions.\n\nBrief: A small shop needs a new wall sign. The client has requested illuminated letters and a drawing for approval, but has not confirmed the dimensions, mounting surface or electrical supply."],
-      ["h2","Check the result against the original brief"],
-      ["p","The output should capture the two confirmed requirements: illuminated letters and an approval drawing. It should flag dimensions, the mounting surface and power supply as unresolved. It may suggest checking the relevant mounting and electrical requirements, but it must not assert a specific fixing detail, material or electrical rating."],
-      ["h2","Create a reusable review table"],
-      ["table",[["Item","Status","Next action"],["Sign type","Confirmed","Include illuminated letters"],["Overall dimensions","Open","Ask client for approved size"],["Mounting surface","Open","Obtain verified site details"],["Power supply","Open","Request qualified electrical information"],["Approval drawing","Confirmed","Prepare after requirements are verified"]]],
-      ["p","This simple table provides a better handoff than an unstructured chat response. Each confirmed item can become a deliverable and each missing item becomes an action. Review the technical decisions yourself before the checklist is sent to anyone."],
-      ["h2","Make the workflow repeatable"],
-      ["p","Save a plain-text template containing the five sections. At the start of a new project, paste in only the approved information. After AI generates a first draft, read it line by line, remove assumptions and assign owners or dates only when confirmed. Keep the approved checklist in your own project folder, not just in a chat."],
-      ["h2","What this workflow does not do"],
-      ["p","The AI assistant does not validate engineering requirements, approve safety-critical details, authenticate a client instruction or replace a professional review. It organizes information; responsibility for the decision remains with the project team."],
-      ["p","Use this workflow for design briefs, website requirements, event plans and small business projects. The same structure works whenever a large amount of information needs to become a short, practical set of next steps."],
-      ["sources",[["OpenAI — Prompt engineering best practices for ChatGPT","https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"]]]
+    "slug": "gemini-notebook-verify-sources",
+    "title": "How to use Gemini Notebook to compare documents and verify the answers",
+    "category": "AI workflows",
+    "date": "2026-12-25",
+    "minutes": 5,
+    "color": "blue",
+    "visual": "05 / RESEARCH\nSOURCE → ANSWER",
+    "excerpt": "Use source-based AI to compare two documents, trace answers to their evidence, and turn findings into an editable review note.",
+    "keywords": [
+      "Gemini Notebook",
+      "NotebookLM source comparison",
+      "AI research workflow",
+      "verify AI answers"
+    ],
+    "body": [
+      [
+        "intro",
+        "The fastest answer is not always the answer you can trust. When you have two versions of a policy, a software manual, or a set of public research notes, a source-based notebook can help you identify changes without losing the evidence. Google's Gemini Notebook supports uploaded and imported sources and lets readers inspect cited passages. This workflow turns that capability into an evidence-first comparison."
+      ],
+      [
+        "h2",
+        "Choose a question before uploading anything"
+      ],
+      [
+        "p",
+        "Write a single question that your documents can answer, such as: What changed between the old and new guide? Select two documents that you have the right to use. Give each source a name that includes its version or publication date. Do not upload client contracts, private records, restricted workplace documents, or other files unless you have permission and have reviewed the service's data terms."
+      ],
+      [
+        "h2",
+        "Create a notebook with a small, focused source set"
+      ],
+      [
+        "p",
+        "Open Gemini Notebook on a supported device, create a notebook, and use the add-source control. Google's current help describes support for several formats, including PDF, pasted text, text documents, and web links. Start with just the two documents that are relevant to your question; adding every available file makes contradictions harder to trace. Use the source panel to include or exclude documents. Product features and plan limits can vary."
+      ],
+      [
+        "h2",
+        "Ask for a comparison you can audit"
+      ],
+      [
+        "code",
+        "Compare only the two selected sources.\nReturn a table: topic, statement in source A, statement in source B, change or disagreement, and citation.\nIf a source does not address a topic, write 'not stated'.\nKeep exact dates and units from the source. Do not invent a conclusion. After the table, list three points I should verify manually."
+      ],
+      [
+        "p",
+        "For example, imagine an older fictional software policy allows weekly backups and a newer one specifies daily backups. A useful answer would identify the different frequency and point to the relevant text in each document. It should not assume that a different retention period or backup location was introduced unless the text supports that claim."
+      ],
+      [
+        "h2",
+        "Inspect the evidence, not only the answer"
+      ],
+      [
+        "p",
+        "Select each citation to see the surrounding passage. Compare names, dates, quantities, exceptions, and version information against the original documents. A citation confirms where the model found supporting material; it does not prove that a source is accurate, complete, or still current. If the answer combines claims from different documents, check that it has not joined facts that apply to different circumstances."
+      ],
+      [
+        "h2",
+        "Keep a decision log"
+      ],
+      [
+        "table",
+        [
+          [
+            "Evidence check",
+            "Your next step"
+          ],
+          [
+            "Same fact in both versions",
+            "Mark as unchanged after checking context."
+          ],
+          [
+            "Different values or dates",
+            "Record both and verify which document applies."
+          ],
+          [
+            "No citation or missing information",
+            "Return to the original sources; mark unresolved."
+          ],
+          [
+            "Source updated after answer was generated",
+            "Repeat the question using the updated source."
+          ]
+        ]
+      ],
+      [
+        "p",
+        "Save only the verified findings in an editable note with the relevant source links. Google's help explains that you can save chat responses to notes, including citations, where supported; keep your own checked record too. If you chat with notebooks in the separate Gemini app, the response may also use other Gemini tools and web search, so check which evidence was actually used."
+      ],
+      [
+        "h2",
+        "The takeaway"
+      ],
+      [
+        "p",
+        "Treat a source-grounded notebook as a comparison assistant, not a final decision-maker. This approach is useful for public documentation, study material, product guides, and authorized internal notes. The real time saving comes from organizing the review and making every important claim traceable."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google — Add or discover new sources",
+            "https://support.google.com/gemininotebook/answer/16215270?hl=en"
+          ],
+          [
+            "Google — Use chat in Gemini Notebook",
+            "https://support.google.com/gemininotebook/answer/16179559"
+          ],
+          [
+            "Google — Notebooks in Gemini Apps",
+            "https://support.google.com/gemininotebook/answer/17003757?hl=en"
+          ],
+          [
+            "ToolCurrent — Better prompt patterns",
+            "./better-ai-prompts.html"
+          ]
+        ]
+      ]
     ]
   },
   {
-    "slug":"gemini-to-google-docs",
-    "title":"How to move a Gemini response into Google Docs",
-    "category":"Software guides",
-    "date":"2026-12-25",
-    "minutes":4,
-    "color":"blue",
-    "visual":"02 / EDIT\nDRAFT → DOC",
-    "excerpt":"Keep AI-generated notes editable and turn a first draft into a document you can verify, revise and share.",
-    "body":[
-      ["intro","A useful answer in an AI chat is often just the first step. If it is going to become a presentation brief, checklist or business document, you will want an editable copy that is easier to revise than the original conversation."],
-      ["h2","Export an answer to Docs"],
-      ["p","Google's Gemini help documentation describes an Export to Docs option for supported responses. In the web app, sign into Gemini, open the response you want to keep, and look for the sharing and export control under the answer. Choose Export to Docs. Google explains that this creates a document in Google Drive."],
-      ["p","Availability can vary according to your account and Workspace administrator settings. If the export control is missing, copy the approved text into a new document manually, and review what is pasted."],
-      ["h2","Start with a useful document structure"],
-      ["p","For example, ask the AI to prepare an outline for a one-page project brief. Request a concise purpose statement, expected deliverables, a list of questions and a checklist. Avoid asking it to make up budgets or desired dates. Use placeholders only where details are genuinely unresolved."],
-      ["h2","Edit before sharing"],
-      ["p","Once the document is created, rename it clearly and add the actual project information only if you are authorized to do so. Check dates, names, numbers, links and factual claims. Delete redundant sections, rewrite generic language and make sure any instructions are actionable."],
-      ["p","Exporting a response does not turn it into verified research or professional advice. The document should contain only claims and commitments you can support. If an important fact was sourced from a website, open the original link and check it before relying on the statement."],
-      ["h2","A three-stage review checklist"],
-      ["table",[["Stage","Check"],["Content","Does the document match the task?"],["Accuracy","Are dates, numbers and quotations correct?"],["Sharing","Are the recipients and access settings appropriate?"]]],
-      ["h2","Build a simple naming convention"],
-      ["p","A filename such as Project-brief-v01 is easier to identify than an unnamed export. Use a consistent revision number or date. When collaborating, keep the approved file in the correct project folder and use the sharing settings your organization requires."],
-      ["h2","Alternatives"],
-      ["p","If the answer is a table, Google also documents an export option for supported table responses to Sheets. When the output will become a working spreadsheet, review the structure and formulas after export. An AI-generated table may look sensible but can still contain incorrect classifications or totals."],
-      ["p","A chat is a useful space for brainstorming. A reviewed document is a better place for a final deliverable. The important step is the human verification between the two."],
-      ["sources",[["Google — Export responses from Gemini Apps","https://support.google.com/gemini/answer/14184041"]]]
+    "slug": "clean-messy-csv-google-sheets",
+    "title": "How to clean a messy CSV in Google Sheets without writing code",
+    "category": "Software guides",
+    "date": "2026-12-25",
+    "minutes": 5,
+    "color": "green",
+    "visual": "06 / CLEAN\nCSV → TABLE",
+    "excerpt": "A practical spreadsheet workflow for separating columns, trimming stray spaces and checking duplicates without losing the original data.",
+    "keywords": [
+      "clean CSV Google Sheets",
+      "remove duplicates",
+      "split text to columns",
+      "trim whitespace"
+    ],
+    "body": [
+      [
+        "intro",
+        "A contact list, product export, or project register can arrive as a collection of crowded text fields and repeated rows. Before importing it into another tool, you need a clean copy that is easy to inspect. Google Sheets has built-in cleanup tools for common problems; the important part is choosing the right order and preserving the original."
+      ],
+      [
+        "h2",
+        "Make a safe working copy"
+      ],
+      [
+        "p",
+        "Start by keeping your original CSV unchanged. Open or import a copy into a spreadsheet and name the initial tab Raw. Duplicate that tab to create a Working tab. If you have private customer or employee information, only use an authorized account and approved storage location. This tutorial uses fictional inventory data."
+      ],
+      [
+        "h2",
+        "Check what the separators mean"
+      ],
+      [
+        "code",
+        "Item,Category,Code\nDesk lamp,Lighting,L-10\nDesk lamp,Lighting,L-10\n Monitor stand ,Accessories,A-22"
+      ],
+      [
+        "p",
+        "A correctly imported CSV normally has its fields in separate columns already. If the data instead arrives in a single column, check the character that separates each field. Google documents a Split text to columns option in the Data menu. Select the appropriate range and separator, then inspect the output. Keep neighboring columns clear so the output does not overwrite useful information. For properly quoted CSV fields with embedded commas, use the CSV import feature rather than naively splitting every comma."
+      ],
+      [
+        "h2",
+        "Normalize ordinary whitespace before comparing records"
+      ],
+      [
+        "p",
+        "Spaces are easy to miss, especially at the start or end of a field. On the working copy, choose the cells containing text and use the Trim whitespace tool in the Data cleanup menu. Check a sample before and after. Non-breaking spaces and unusual characters may need separate investigation; Google notes that its trim tool does not remove non-breaking spaces."
+      ],
+      [
+        "h2",
+        "Decide what counts as a duplicate"
+      ],
+      [
+        "p",
+        "The repeated Desk lamp row appears to be an exact duplicate, but two rows with the same product name are not necessarily identical. One might have a different supplier or stock location. Choose a key that matches your data's meaning, such as a product code plus location. Never remove all rows based on a name alone when distinct records are possible."
+      ],
+      [
+        "p",
+        "Select the full working table and use Remove duplicates under Data cleanup, choosing the columns you want to compare and identifying whether the range has headers. Inspect the result rather than assuming every removed row was unnecessary."
+      ],
+      [
+        "h2",
+        "Do a final reconciliation"
+      ],
+      [
+        "table",
+        [
+          [
+            "Check",
+            "What to verify"
+          ],
+          [
+            "Row count",
+            "Original count minus intentionally removed duplicates."
+          ],
+          [
+            "Column count",
+            "Fields appear in the correct columns."
+          ],
+          [
+            "Key fields",
+            "No missing or unexpectedly altered item codes."
+          ],
+          [
+            "Sample records",
+            "Compare several rows against the raw tab."
+          ],
+          [
+            "CSV export",
+            "Reopen the exported file and verify headers and values."
+          ]
+        ]
+      ],
+      [
+        "p",
+        "For the fictional example, the resulting data should contain one Desk lamp and one Monitor stand, with their codes unchanged. Leading and trailing ordinary spaces should be removed. If the list contains intentionally repeated transactions, retain them; summarize or group records rather than deleting them."
+      ],
+      [
+        "h2",
+        "Make it a repeatable process"
+      ],
+      [
+        "p",
+        "Keep a short log of the steps taken, the columns used to identify duplicates, and the number of rows changed. When an updated export arrives, perform the same comparisons again on a fresh copy. A cleaned spreadsheet is only useful when you know how the transformation was made and can explain what changed."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google — Split text, remove duplicates, or trim whitespace",
+            "https://support.google.com/docs/answer/6325535?hl=en"
+          ],
+          [
+            "ToolCurrent — Turn a brief into a checklist",
+            "./ai-workflow-project-checklist.html"
+          ]
+        ]
+      ]
     ]
   },
   {
-    "slug":"better-ai-prompts",
-    "title":"5 prompt patterns that make AI answers more useful",
-    "category":"AI workflows",
-    "date":"2026-12-25",
-    "minutes":6,
-    "color":"orange",
-    "visual":"03 / PROMPT\nASK → REFINE",
-    "excerpt":"Five practical patterns for clearer outputs, fewer assumptions and more effective everyday work.",
-    "body":[
-      ["intro","The best prompt is not necessarily the longest one. It is the one that gives the assistant the information and boundaries it needs to do a specific task. Here are five patterns that work well for drafting, learning and organizing everyday projects."],
-      ["h2","1. Give the assistant a defined output"],
-      ["p","Ask for something concrete: a comparison table, three draft subject lines, a checklist or a structured outline. The format helps establish what counts as a finished answer."],
-      ["code","Explain this concept for a beginner. Use a short definition, one example, one common mistake and a recap. Keep technical terms accurate."],
-      ["h2","2. Supply relevant context"],
-      ["p","For a design project, the audience, material constraints and requested deliverable may matter more than a long list of adjectives. Use only information you are allowed to share. Avoid uploading confidential data just to make the prompt more detailed."],
-      ["h2","3. Ask the assistant to identify missing details"],
-      ["p","AI systems can sometimes fill gaps with plausible but incorrect assumptions. Have the assistant explicitly label unknowns instead of making up an answer."],
-      ["code","List facts that are stated, questions that remain open, and suggestions that require confirmation. Do not invent specifications, quotes, dates or prices."],
-      ["h2","4. Break a complicated task into stages"],
-      ["p","For a research article, first request an outline and source plan. Then write sections from relevant verified material. Finally check the article for claims that require citations. This is usually easier to inspect than a single sprawling response."],
-      ["h2","5. Iterate after reviewing"],
-      ["p","Read the first result, identify what is missing, and ask for a specific revision. For example: shorten the introduction, retain all the original figures, and add an example for a beginner. OpenAI's guidance encourages clear instructions and refinement based on the response."],
-      ["h2","A reusable prompt template"],
-      ["code","Goal: [what you need]\nAudience: [who will use it]\nContext: [relevant, shareable details]\nOutput: [format and length]\nConstraints: [what to preserve, avoid or verify]\nUncertainty: label assumptions and ask about missing facts."],
-      ["h2","The human review step"],
-      ["p","A well-written prompt does not guarantee a correct response. Before relying on an answer, check primary sources, validate calculations and use your own judgment. Do not present a generated review as an experiment you conducted, or a generated citation as a source you actually checked."],
-      ["p","Start with one pattern and use it for a recurring task this week. Improve the prompt as you discover where the answer falls short. A small library of verified templates is more helpful than a huge collection of prompts that have never been tested."],
-      ["sources",[["OpenAI — Prompt engineering best practices","https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"]]]
+    "slug": "ai-workflow-project-checklist",
+    "title": "Turn a messy project brief into an actionable checklist with AI",
+    "category": "AI workflows",
+    "date": "2026-12-25",
+    "minutes": 5,
+    "color": "violet",
+    "visual": "01 / PLAN\nBRIEF → ACTION",
+    "excerpt": "A repeatable workflow for turning scattered requirements into clear deliverables, questions and review checkpoints.",
+    "body": [
+      [
+        "intro",
+        "A brief that arrives in a long email or a series of messages is not automatically a plan. Before a project can move forward, someone needs to separate confirmed requirements, open questions, deliverables and constraints. An AI assistant can help organize that work, provided you supply the right context and verify the result."
+      ],
+      [
+        "h2",
+        "Start with sanitized project information"
+      ],
+      [
+        "p",
+        "Remove confidential client names, addresses, unpublished rates, credentials and personal data. Replace them with neutral labels such as Client A or Project B. If your employer or client prohibits sharing project information with external tools, use a fictional example instead. An AI tool is not a substitute for permission to disclose data."
+      ],
+      [
+        "h2",
+        "Use a structured prompt"
+      ],
+      [
+        "p",
+        "Describe the deliverable, audience, format and constraints. OpenAI's prompt-writing guidance emphasizes clear instructions, useful context and reviewing or refining the output. This makes a structured prompt a better starting point than a vague request to make a plan."
+      ],
+      [
+        "code",
+        "Organize the following fictional project brief.\n\nReturn five sections: confirmed requirements, missing information, deliverables, dependencies, and a review checklist.\n\nDo not invent dates, fees, specifications or approvals. Mark uncertainty as a question. Separate facts from suggestions.\n\nBrief: A small shop needs a new wall sign. The client has requested illuminated letters and a drawing for approval, but has not confirmed the dimensions, mounting surface or electrical supply."
+      ],
+      [
+        "h2",
+        "Check the result against the original brief"
+      ],
+      [
+        "p",
+        "The output should capture the two confirmed requirements: illuminated letters and an approval drawing. It should flag dimensions, the mounting surface and power supply as unresolved. It may suggest checking the relevant mounting and electrical requirements, but it must not assert a specific fixing detail, material or electrical rating."
+      ],
+      [
+        "h2",
+        "Create a reusable review table"
+      ],
+      [
+        "table",
+        [
+          [
+            "Item",
+            "Status",
+            "Next action"
+          ],
+          [
+            "Sign type",
+            "Confirmed",
+            "Include illuminated letters"
+          ],
+          [
+            "Overall dimensions",
+            "Open",
+            "Ask client for approved size"
+          ],
+          [
+            "Mounting surface",
+            "Open",
+            "Obtain verified site details"
+          ],
+          [
+            "Power supply",
+            "Open",
+            "Request qualified electrical information"
+          ],
+          [
+            "Approval drawing",
+            "Confirmed",
+            "Prepare after requirements are verified"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "This simple table provides a better handoff than an unstructured chat response. Each confirmed item can become a deliverable and each missing item becomes an action. Review the technical decisions yourself before the checklist is sent to anyone."
+      ],
+      [
+        "h2",
+        "Make the workflow repeatable"
+      ],
+      [
+        "p",
+        "Save a plain-text template containing the five sections. At the start of a new project, paste in only the approved information. After AI generates a first draft, read it line by line, remove assumptions and assign owners or dates only when confirmed. Keep the approved checklist in your own project folder, not just in a chat."
+      ],
+      [
+        "h2",
+        "What this workflow does not do"
+      ],
+      [
+        "p",
+        "The AI assistant does not validate engineering requirements, approve safety-critical details, authenticate a client instruction or replace a professional review. It organizes information; responsibility for the decision remains with the project team."
+      ],
+      [
+        "p",
+        "Use this workflow for design briefs, website requirements, event plans and small business projects. The same structure works whenever a large amount of information needs to become a short, practical set of next steps."
+      ],
+      [
+        "sources",
+        [
+          [
+            "OpenAI — Prompt engineering best practices for ChatGPT",
+            "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+          ]
+        ]
+      ]
     ]
   },
   {
-    "slug":"choose-free-ai-tool",
-    "title":"How to choose a free AI tool without getting trapped by subscriptions",
-    "category":"Tool comparisons",
-    "date":"2026-12-25",
-    "minutes":5,
-    "color":"green",
-    "visual":"04 / SELECT\nFREE ≠ UNLIMITED",
-    "excerpt":"A simple evaluation framework to compare limits, privacy, export options and long-term usefulness.",
-    "body":[
-      ["intro","There are many tools that advertise free AI features. That does not mean that every function is free, that the usage allowance is unlimited, or that the service will keep the same pricing in the future. A careful comparison starts with the job you need the tool to perform."],
-      ["h2","Define the task first"],
-      ["p","Are you writing summaries, creating graphics, coding, learning or making a spreadsheet? A specialized tool may be more useful than a general-purpose assistant for a narrow task. Write down the essential output and decide which advanced features you can live without."],
-      ["h2","Check what free actually means"],
-      ["p","Read the provider's current plan information. Check whether free usage is limited by daily requests, monthly credits, output resolution, watermarking or export formats. Look for whether a payment method is required to start a trial, and review cancellation terms before enrolling."],
-      ["h2","Check privacy and acceptable use"],
-      ["p","Find the provider's privacy information and data-use settings. If the work involves employer, customer or confidential material, confirm that your organization authorizes the tool for that kind of information. Do not upload a private document merely to test a free feature."],
-      ["h2","Run the same test in each tool"],
-      ["p","Choose a small, non-sensitive example. For a writing assistant, ask each tool to organize the same fictional brief. For a visual tool, try the same simple image description. Record how much editing you need, whether the output format is suitable and whether the result meets your requirements."],
-      ["table",[["Criterion","Question"],["Core features","Can it finish the task?"],["Free limits","Can the allowance cover normal usage?"],["Export","Can I save an editable or reusable output?"],["Privacy","Is the tool suitable for my data?"],["Reliability","Does the result need extensive correction?"]]],
-      ["h2","Avoid tool-hopping"],
-      ["p","A free service is not free in terms of time if you spend hours relearning the interface every week. Select one primary tool for a repeated task and keep a practical alternative. Store your own prompts and reusable files independently so a pricing or feature change does not disrupt your whole workflow."],
-      ["h2","Be skeptical of extraordinary claims"],
-      ["p","A tool promising flawless results, guaranteed income or unlimited premium usage deserves extra scrutiny. Check official documentation and independent evidence. Avoid entering payment information into unknown websites or sharing account credentials for supposedly exclusive access."],
-      ["p","Make a choice based on real work rather than the number of features on a landing page. Revisit your evaluation when the provider changes its plan or when your own requirements change."]
+    "slug": "gemini-to-google-docs",
+    "title": "How to move a Gemini response into Google Docs",
+    "category": "Software guides",
+    "date": "2026-12-25",
+    "minutes": 4,
+    "color": "blue",
+    "visual": "02 / EDIT\nDRAFT → DOC",
+    "excerpt": "Keep AI-generated notes editable and turn a first draft into a document you can verify, revise and share.",
+    "body": [
+      [
+        "intro",
+        "A useful answer in an AI chat is often just the first step. If it is going to become a presentation brief, checklist or business document, you will want an editable copy that is easier to revise than the original conversation."
+      ],
+      [
+        "h2",
+        "Export an answer to Docs"
+      ],
+      [
+        "p",
+        "Google's Gemini help documentation describes an Export to Docs option for supported responses. In the web app, sign into Gemini, open the response you want to keep, and look for the sharing and export control under the answer. Choose Export to Docs. Google explains that this creates a document in Google Drive."
+      ],
+      [
+        "p",
+        "Availability can vary according to your account and Workspace administrator settings. If the export control is missing, copy the approved text into a new document manually, and review what is pasted."
+      ],
+      [
+        "h2",
+        "Start with a useful document structure"
+      ],
+      [
+        "p",
+        "For example, ask the AI to prepare an outline for a one-page project brief. Request a concise purpose statement, expected deliverables, a list of questions and a checklist. Avoid asking it to make up budgets or desired dates. Use placeholders only where details are genuinely unresolved."
+      ],
+      [
+        "h2",
+        "Edit before sharing"
+      ],
+      [
+        "p",
+        "Once the document is created, rename it clearly and add the actual project information only if you are authorized to do so. Check dates, names, numbers, links and factual claims. Delete redundant sections, rewrite generic language and make sure any instructions are actionable."
+      ],
+      [
+        "p",
+        "Exporting a response does not turn it into verified research or professional advice. The document should contain only claims and commitments you can support. If an important fact was sourced from a website, open the original link and check it before relying on the statement."
+      ],
+      [
+        "h2",
+        "A three-stage review checklist"
+      ],
+      [
+        "table",
+        [
+          [
+            "Stage",
+            "Check"
+          ],
+          [
+            "Content",
+            "Does the document match the task?"
+          ],
+          [
+            "Accuracy",
+            "Are dates, numbers and quotations correct?"
+          ],
+          [
+            "Sharing",
+            "Are the recipients and access settings appropriate?"
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "Build a simple naming convention"
+      ],
+      [
+        "p",
+        "A filename such as Project-brief-v01 is easier to identify than an unnamed export. Use a consistent revision number or date. When collaborating, keep the approved file in the correct project folder and use the sharing settings your organization requires."
+      ],
+      [
+        "h2",
+        "Alternatives"
+      ],
+      [
+        "p",
+        "If the answer is a table, Google also documents an export option for supported table responses to Sheets. When the output will become a working spreadsheet, review the structure and formulas after export. An AI-generated table may look sensible but can still contain incorrect classifications or totals."
+      ],
+      [
+        "p",
+        "A chat is a useful space for brainstorming. A reviewed document is a better place for a final deliverable. The important step is the human verification between the two."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google — Export responses from Gemini Apps",
+            "https://support.google.com/gemini/answer/14184041"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "better-ai-prompts",
+    "title": "5 prompt patterns that make AI answers more useful",
+    "category": "AI workflows",
+    "date": "2026-12-25",
+    "minutes": 6,
+    "color": "orange",
+    "visual": "03 / PROMPT\nASK → REFINE",
+    "excerpt": "Five practical patterns for clearer outputs, fewer assumptions and more effective everyday work.",
+    "body": [
+      [
+        "intro",
+        "The best prompt is not necessarily the longest one. It is the one that gives the assistant the information and boundaries it needs to do a specific task. Here are five patterns that work well for drafting, learning and organizing everyday projects."
+      ],
+      [
+        "h2",
+        "1. Give the assistant a defined output"
+      ],
+      [
+        "p",
+        "Ask for something concrete: a comparison table, three draft subject lines, a checklist or a structured outline. The format helps establish what counts as a finished answer."
+      ],
+      [
+        "code",
+        "Explain this concept for a beginner. Use a short definition, one example, one common mistake and a recap. Keep technical terms accurate."
+      ],
+      [
+        "h2",
+        "2. Supply relevant context"
+      ],
+      [
+        "p",
+        "For a design project, the audience, material constraints and requested deliverable may matter more than a long list of adjectives. Use only information you are allowed to share. Avoid uploading confidential data just to make the prompt more detailed."
+      ],
+      [
+        "h2",
+        "3. Ask the assistant to identify missing details"
+      ],
+      [
+        "p",
+        "AI systems can sometimes fill gaps with plausible but incorrect assumptions. Have the assistant explicitly label unknowns instead of making up an answer."
+      ],
+      [
+        "code",
+        "List facts that are stated, questions that remain open, and suggestions that require confirmation. Do not invent specifications, quotes, dates or prices."
+      ],
+      [
+        "h2",
+        "4. Break a complicated task into stages"
+      ],
+      [
+        "p",
+        "For a research article, first request an outline and source plan. Then write sections from relevant verified material. Finally check the article for claims that require citations. This is usually easier to inspect than a single sprawling response."
+      ],
+      [
+        "h2",
+        "5. Iterate after reviewing"
+      ],
+      [
+        "p",
+        "Read the first result, identify what is missing, and ask for a specific revision. For example: shorten the introduction, retain all the original figures, and add an example for a beginner. OpenAI's guidance encourages clear instructions and refinement based on the response."
+      ],
+      [
+        "h2",
+        "A reusable prompt template"
+      ],
+      [
+        "code",
+        "Goal: [what you need]\nAudience: [who will use it]\nContext: [relevant, shareable details]\nOutput: [format and length]\nConstraints: [what to preserve, avoid or verify]\nUncertainty: label assumptions and ask about missing facts."
+      ],
+      [
+        "h2",
+        "The human review step"
+      ],
+      [
+        "p",
+        "A well-written prompt does not guarantee a correct response. Before relying on an answer, check primary sources, validate calculations and use your own judgment. Do not present a generated review as an experiment you conducted, or a generated citation as a source you actually checked."
+      ],
+      [
+        "p",
+        "Start with one pattern and use it for a recurring task this week. Improve the prompt as you discover where the answer falls short. A small library of verified templates is more helpful than a huge collection of prompts that have never been tested."
+      ],
+      [
+        "sources",
+        [
+          [
+            "OpenAI — Prompt engineering best practices",
+            "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "choose-free-ai-tool",
+    "title": "How to choose a free AI tool without getting trapped by subscriptions",
+    "category": "Tool comparisons",
+    "date": "2026-12-25",
+    "minutes": 5,
+    "color": "green",
+    "visual": "04 / SELECT\nFREE ≠ UNLIMITED",
+    "excerpt": "A simple evaluation framework to compare limits, privacy, export options and long-term usefulness.",
+    "body": [
+      [
+        "intro",
+        "There are many tools that advertise free AI features. That does not mean that every function is free, that the usage allowance is unlimited, or that the service will keep the same pricing in the future. A careful comparison starts with the job you need the tool to perform."
+      ],
+      [
+        "h2",
+        "Define the task first"
+      ],
+      [
+        "p",
+        "Are you writing summaries, creating graphics, coding, learning or making a spreadsheet? A specialized tool may be more useful than a general-purpose assistant for a narrow task. Write down the essential output and decide which advanced features you can live without."
+      ],
+      [
+        "h2",
+        "Check what free actually means"
+      ],
+      [
+        "p",
+        "Read the provider's current plan information. Check whether free usage is limited by daily requests, monthly credits, output resolution, watermarking or export formats. Look for whether a payment method is required to start a trial, and review cancellation terms before enrolling."
+      ],
+      [
+        "h2",
+        "Check privacy and acceptable use"
+      ],
+      [
+        "p",
+        "Find the provider's privacy information and data-use settings. If the work involves employer, customer or confidential material, confirm that your organization authorizes the tool for that kind of information. Do not upload a private document merely to test a free feature."
+      ],
+      [
+        "h2",
+        "Run the same test in each tool"
+      ],
+      [
+        "p",
+        "Choose a small, non-sensitive example. For a writing assistant, ask each tool to organize the same fictional brief. For a visual tool, try the same simple image description. Record how much editing you need, whether the output format is suitable and whether the result meets your requirements."
+      ],
+      [
+        "table",
+        [
+          [
+            "Criterion",
+            "Question"
+          ],
+          [
+            "Core features",
+            "Can it finish the task?"
+          ],
+          [
+            "Free limits",
+            "Can the allowance cover normal usage?"
+          ],
+          [
+            "Export",
+            "Can I save an editable or reusable output?"
+          ],
+          [
+            "Privacy",
+            "Is the tool suitable for my data?"
+          ],
+          [
+            "Reliability",
+            "Does the result need extensive correction?"
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "Avoid tool-hopping"
+      ],
+      [
+        "p",
+        "A free service is not free in terms of time if you spend hours relearning the interface every week. Select one primary tool for a repeated task and keep a practical alternative. Store your own prompts and reusable files independently so a pricing or feature change does not disrupt your whole workflow."
+      ],
+      [
+        "h2",
+        "Be skeptical of extraordinary claims"
+      ],
+      [
+        "p",
+        "A tool promising flawless results, guaranteed income or unlimited premium usage deserves extra scrutiny. Check official documentation and independent evidence. Avoid entering payment information into unknown websites or sharing account credentials for supposedly exclusive access."
+      ],
+      [
+        "p",
+        "Make a choice based on real work rather than the number of features on a landing page. Revisit your evaluation when the provider changes its plan or when your own requirements change."
+      ]
     ]
   }
 ]

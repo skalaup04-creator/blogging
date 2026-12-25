@@ -43,7 +43,7 @@ def render_block(block):
     raise ValueError(k)
 for a in articles:
     fn=a['slug']+'.html'
-    related=''.join(card(x) for x in articles if x!=a) 
+    related=''.join(card(x) for x in [x for x in articles if x!=a][:3]) 
     body=f'''<div class="shell article-shell"><a class="back" href="./index.html#articles">← Back to articles</a><article class="article"><header class="article-head"><div class="eyebrow">{e(a['category'])}</div><h1>{e(a['title'])}</h1><p class="article-desc">{e(a['excerpt'])}</p><div class="meta"><time datetime="{a['date']}">{date(a['date'])}</time><span>·</span>{a['minutes']} min read</div></header>{visual(a)}<div class="prose">{''.join(render_block(b) for b in a['body'])}<button class="outline share" type="button">Copy article link</button></div></article><section class="related"><h2>Keep reading</h2><div class="posts">{related}</div></section></div>'''
     ld={'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['excerpt'],'datePublished':a['date'],'dateModified':a['date'],'author':{'@type':'Organization','name':'ToolCurrent'},'publisher':{'@type':'Organization','name':'ToolCurrent'},'mainEntityOfPage':base+'/'+fn}
     (out/fn).write_text(doc(a['title']+' | ToolCurrent',a['excerpt'],fn,body,ld),encoding='utf-8')
