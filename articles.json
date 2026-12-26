@@ -1,5 +1,579 @@
 [
   {
+    "slug": "6g-imt-2030-what-to-expect",
+    "title": "6G is taking shape: what to watch in 2027 and beyond",
+    "category": "Future tech",
+    "date": "2026-12-26",
+    "minutes": 5,
+    "color": "blue",
+    "visual": "07 / NETWORKS\n6G → 2030",
+    "excerpt": "The next generation of mobile networks is moving through standards development. Here is what is confirmed, what remains a goal, and why 5G still matters.",
+    "keywords": [
+      "6G technology",
+      "IMT-2030",
+      "6G timeline",
+      "future mobile networks"
+    ],
+    "body": [
+      [
+        "intro",
+        "The most important 6G story in late 2026 is not a phone launch. It is the work of defining how the next generation of mobile networks should behave. The International Telecommunication Union (ITU) reported on December 18 that three technical reports supporting its IMT-2030 framework had been approved. The next phase is about evaluating proposed technologies, not promising a universal release date."
+      ],
+      [
+        "h2",
+        "What has actually changed?"
+      ],
+      [
+        "p",
+        "The ITU's IMT-2030 framework sets objectives for wireless communication in the 2030 era. Its December update confirms progress on performance requirements, evaluation methods and the process for evaluating radio technologies. Candidate submissions are expected to start in 2027. Commercial deployment will be a separate question, shaped by compatible equipment, spectrum decisions, network investment and national regulations."
+      ],
+      [
+        "h2",
+        "What could 6G make possible?"
+      ],
+      [
+        "p",
+        "One area worth watching is the combination of communications and sensing. Imagine a warehouse in which a future network supports both data exchange and locating equipment. Another potential use is more immersive remote collaboration, where a technician and remote expert share spatial information. These are illustrative scenarios, not products currently available to every business."
+      ],
+      [
+        "table",
+        [
+          [
+            "Area",
+            "What to monitor"
+          ],
+          [
+            "Connectivity",
+            "Coverage and consistency, not only laboratory speeds."
+          ],
+          [
+            "AI and networks",
+            "Practical evidence that automated network management improves reliability."
+          ],
+          [
+            "Sensing",
+            "Clear limits on accuracy, privacy and supported use cases."
+          ],
+          [
+            "Commercial reality",
+            "Certified devices, spectrum availability, carrier announcements and costs."
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "Should you wait for 6G before buying a phone?"
+      ],
+      [
+        "p",
+        "For most buyers, no. Choose a device based on coverage and performance you can use now. If your current 5G phone meets your needs, a future standard alone is not a reason to replace it. If you manage a connected business, prioritize reliable infrastructure, software updates and clear upgrade paths rather than buying equipment based on its marketing label."
+      ],
+      [
+        "h2",
+        "The 2027 watchlist"
+      ],
+      [
+        "p",
+        "Follow candidate submissions, published evaluation criteria and independent technical demonstrations. Separate a laboratory peak rate from a practical service available in a crowded city or rural location. The big question is whether future networks can deliver useful new experiences consistently and efficiently. That is a stronger measure than any single speed headline."
+      ],
+      [
+        "sources",
+        [
+          [
+            "ITU — IMT-2030 update, December 18, 2026",
+            "https://www.itu.int/hub/2026/12/imt-2030-framework-rapid-progress-towards-6g/"
+          ],
+          [
+            "ITU — IMT-2030 framework",
+            "https://www.itu.int/imt-2030/"
+          ],
+          [
+            "ITU — December 2026 terrestrial services update",
+            "https://www.itu.int/hub/2026/12/from-6g-to-autonomous-shipping-the-future-of-terrestrial-services/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "wifi-8-reliability-next-generation",
+    "title": "Wi-Fi 8 explained: why reliability could matter more than speed",
+    "category": "Future tech",
+    "date": "2026-12-26",
+    "minutes": 5,
+    "color": "green",
+    "visual": "08 / WIRELESS\nSTAY CONNECTED",
+    "excerpt": "Wi-Fi 8 is being designed for more dependable connections. Learn how the emerging standard differs from Wi-Fi 7 and what to consider before upgrading.",
+    "keywords": [
+      "Wi-Fi 8",
+      "IEEE 802.11bn",
+      "Wi-Fi 7 vs Wi-Fi 8",
+      "wireless reliability"
+    ],
+    "body": [
+      [
+        "intro",
+        "A router can advertise an impressive maximum speed while your video call still freezes in the next room. Wi-Fi 8, the next-generation technology associated with the IEEE 802.11bn project, is intended to improve the experience in difficult real-world conditions. Its development is especially interesting for anyone who values a stable connection more than a larger number on the box."
+      ],
+      [
+        "h2",
+        "The reliability problem"
+      ],
+      [
+        "p",
+        "A crowded apartment building, an office full of devices and a person moving between access points all create different wireless challenges. The next standard's design work targets more consistent throughput, fewer lost packets and reduced latency in particular test scenarios. These are engineering objectives, not a promise that each home will experience the same improvement."
+      ],
+      [
+        "h2",
+        "How it differs from Wi-Fi 7"
+      ],
+      [
+        "p",
+        "Wi-Fi 7 introduced tools that can expand performance, including wider channels and the ability to use multiple links. Wi-Fi 8 research focuses more heavily on how reliably the network behaves when coverage is imperfect, interference increases or users move between areas. The practical question is not just how quickly a laptop can download a file beside a router, but whether several people can use the network smoothly throughout a building."
+      ],
+      [
+        "table",
+        [
+          [
+            "Situation",
+            "A useful measure"
+          ],
+          [
+            "Video calls",
+            "Stability and interruptions during the call."
+          ],
+          [
+            "Large downloads",
+            "Sustained transfer rate in the rooms where you work."
+          ],
+          [
+            "Moving between rooms",
+            "Whether connections remain usable as access points change."
+          ],
+          [
+            "Busy networks",
+            "Latency when several devices are active."
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "When can consumers expect devices?"
+      ],
+      [
+        "p",
+        "Qualcomm, a contributor to the standards effort, currently projects final approval and certification activity in 2028. That is an industry forecast, not a guaranteed product date. Draft-based products or demonstrations may arrive earlier; the final interoperability status and actual performance should be checked before a purchase."
+      ],
+      [
+        "h2",
+        "Improve your current Wi-Fi first"
+      ],
+      [
+        "p",
+        "Use no-cost troubleshooting before buying new equipment: place your router in an open, central area, measure performance from the rooms you actually use and update its official firmware. Check whether slow service is caused by the internet connection itself rather than the wireless network. If you plan an office network, document coverage and usage patterns now. That evidence will help you decide whether a future upgrade solves a real problem."
+      ],
+      [
+        "sources",
+        [
+          [
+            "IEEE — 802.11bn project scope",
+            "https://standards.ieee.org/ieee/802.11bn/11393/"
+          ],
+          [
+            "Qualcomm — Wi-Fi 8 overview and projected timing",
+            "https://www.qualcomm.com/wi-fi/wi-fi-8"
+          ],
+          [
+            "Qualcomm — Reliability design discussion",
+            "https://www.qualcomm.com/news/onq/2025/07/wi-fi-8-advancing-wireless-through-ultra-high-reliability"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "ai-smart-glasses-2027",
+    "title": "AI smart glasses in 2027: a practical guide to the next wearable interface",
+    "category": "Future tech",
+    "date": "2026-12-26",
+    "minutes": 5,
+    "color": "violet",
+    "visual": "09 / WEARABLES\nSEE + ASK",
+    "excerpt": "AI-assisted eyewear is moving from demonstrations to consumer products. Understand audio glasses, display glasses and the trade-offs to watch.",
+    "keywords": [
+      "AI smart glasses 2027",
+      "Android XR",
+      "AI eyewear",
+      "wearable technology"
+    ],
+    "body": [
+      [
+        "intro",
+        "For years, interacting with a digital assistant meant taking a phone out of your pocket. AI-assisted eyewear explores another interface: a wearable that can listen, respond and, on supported models, provide help with what is in front of you. Google's December 10, 2026 announcement confirmed availability of its intelligent eyewear from Gentle Monster and Warby Parker in collaboration with Samsung. That makes the category worth watching beyond concept videos."
+      ],
+      [
+        "h2",
+        "Audio glasses and display glasses are not the same"
+      ],
+      [
+        "p",
+        "Audio-focused eyewear gives information through sound and may include cameras or microphones. Display-equipped products can place selected digital information in the wearer's field of vision. Larger XR devices may prioritize virtual workspaces and entertainment rather than an everyday glasses shape. Product functionality, country availability and supported apps vary, so check the current specification for each device."
+      ],
+      [
+        "h2",
+        "A practical example"
+      ],
+      [
+        "p",
+        "Imagine a traveller in an unfamiliar city asking for directions while keeping their hands free. An audio response could be enough for the next step; a display might show a simple visual cue. In a workshop, an employee could ask for a public instruction manual while working. Neither scenario removes the need to check important information or follow practical safety rules, especially around vehicles and machinery."
+      ],
+      [
+        "h2",
+        "What to check before buying"
+      ],
+      [
+        "table",
+        [
+          [
+            "Feature",
+            "Question to ask"
+          ],
+          [
+            "Comfort",
+            "Will the glasses fit comfortably for the amount of time you expect to wear them?"
+          ],
+          [
+            "Battery",
+            "How long do the functions you need actually run?"
+          ],
+          [
+            "Privacy",
+            "What is recorded, shared, stored or uploaded, and how can recording be disabled?"
+          ],
+          [
+            "Display",
+            "Can information be read outdoors without obstructing the real world?"
+          ],
+          [
+            "Compatibility",
+            "Do the required apps, phone, language and region have support?"
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "The outlook for 2027"
+      ],
+      [
+        "p",
+        "Expect competing approaches rather than a single winner: simple audio assistants, compact displays and more capable wired or headset-style systems. The strongest everyday use cases will be those that reduce friction without making people look away from their surroundings. Watch independent comfort and battery testing, accessibility options, and how vendors handle camera privacy. Do not assume every announced function is available in every country."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google — Intelligent eyewear availability, December 10, 2026",
+            "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+          ],
+          [
+            "Google — Android XR eyewear categories",
+            "https://blog.google/products-and-platforms/platforms/android/android-xr-io-2026/"
+          ],
+          [
+            "Google — XREAL AURA wired XR glasses, October 28, 2026",
+            "https://blog.google/products-and-platforms/platforms/android/xreal-aura/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "on-device-ai-local-models",
+    "title": "On-device AI: why your next phone or PC may need less cloud computing",
+    "category": "Future tech",
+    "date": "2026-12-26",
+    "minutes": 5,
+    "color": "orange",
+    "visual": "10 / LOCAL AI\nRUN ON DEVICE",
+    "excerpt": "AI models are becoming practical on compatible local hardware. Learn the difference between local, cloud and hybrid AI and what to look for in 2027.",
+    "keywords": [
+      "on-device AI",
+      "local AI models",
+      "Gemini Nano",
+      "Foundry Local",
+      "AI PC"
+    ],
+    "body": [
+      [
+        "intro",
+        "Not every AI request needs to travel to a remote server. As compact language models and device accelerators improve, phones and computers can handle some tasks locally. Android developer documentation describes Gemini Nano through AICore, and Microsoft's Foundry Local documentation describes running compatible language models on Windows. These are examples of a broader shift toward local and hybrid AI, not proof that cloud AI is going away."
+      ],
+      [
+        "h2",
+        "What does local AI mean?"
+      ],
+      [
+        "p",
+        "For a local inference task, the device runs the model itself. The required model and software may have to be downloaded first, and support depends on the device, memory, available storage and software. In a cloud workflow, the request goes to remote computing infrastructure. Hybrid designs choose between those options according to the task and device capabilities."
+      ],
+      [
+        "table",
+        [
+          [
+            "Approach",
+            "Best suited to"
+          ],
+          [
+            "On-device",
+            "Supported short tasks where offline use, responsiveness or controlled data handling matters."
+          ],
+          [
+            "Cloud",
+            "Large or complex tasks where remote models offer capabilities not available locally."
+          ],
+          [
+            "Hybrid",
+            "Workflows that need a local option and an explicit fallback for difficult requests."
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "An example you can actually evaluate"
+      ],
+      [
+        "p",
+        "Consider summarizing public notes from a meeting while travelling. A local model might generate a quick draft even when a connection is unreliable. Test it with several examples that you can verify manually. Count useful summaries, missed decisions and invented details. A faster answer is not valuable if the model changes the meaning of the notes."
+      ],
+      [
+        "h2",
+        "Privacy and performance trade-offs"
+      ],
+      [
+        "p",
+        "Local processing can reduce the need to send data elsewhere, but it is not automatically private. The app may synchronize files, collect telemetry or send complex requests to a cloud service. Check its documentation and settings. Likewise, a smaller model may have different limitations from a larger remote model, and sustained use can affect battery life."
+      ],
+      [
+        "h2",
+        "What to watch when buying technology"
+      ],
+      [
+        "p",
+        "Look for documented offline capabilities, compatible model options, memory requirements and independent measurements. Do not buy a device solely because it advertises an AI accelerator. A compatible CPU or GPU may be enough for a particular local model. In 2027, the useful question will be how much work can be completed accurately with the equipment users already have."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Android Developers — Gemini Nano and AICore",
+            "https://developer.android.com/ai/gemini-nano?hl=en"
+          ],
+          [
+            "Microsoft Learn — Get started with Foundry Local",
+            "https://learn.microsoft.com/windows/ai/foundry-local/get-started"
+          ],
+          [
+            "Microsoft Learn — Local AI options on Windows",
+            "https://learn.microsoft.com/en-us/windows/ai/models"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "post-quantum-cryptography-2027",
+    "title": "Post-quantum cryptography: why digital security is changing before quantum computers arrive",
+    "category": "Future tech",
+    "date": "2026-12-26",
+    "minutes": 5,
+    "color": "blue",
+    "visual": "11 / SECURITY\nQUANTUM READY",
+    "excerpt": "New cryptography standards are moving from research into deployment. Understand why future quantum threats matter today and what organizations should monitor.",
+    "keywords": [
+      "post quantum cryptography",
+      "PQC 2027",
+      "quantum resistant encryption",
+      "ML-KEM",
+      "NIST standards"
+    ],
+    "body": [
+      [
+        "intro",
+        "The transition to quantum-resistant cryptography is an example of future technology that matters before its most dramatic hardware exists. A sufficiently capable quantum computer could threaten some widely deployed public-key cryptography. NIST finalized its first group of post-quantum standards in 2024, and published updated transition guidance in October 2026. On December 3 it urged organizations to accelerate preparation, particularly for sensitive systems."
+      ],
+      [
+        "h2",
+        "What is the problem?"
+      ],
+      [
+        "p",
+        "Modern websites, applications and enterprise systems use cryptographic mechanisms to establish secure sessions or verify that software and messages have not been altered. Some of the mathematical assumptions behind existing public-key techniques may not hold against a sufficiently advanced quantum algorithm. The date at which such hardware becomes practical remains uncertain."
+      ],
+      [
+        "h2",
+        "Why start before a quantum computer can do that?"
+      ],
+      [
+        "p",
+        "Some records need protection for years. A party could retain encrypted material today and attempt to decrypt it later if new capabilities become available. Long-lived information therefore creates a reason to consider transitions before the technology reaches its mature form. Replacing cryptography across software, hardware and organizations can also take time."
+      ],
+      [
+        "h2",
+        "Three standards to recognize"
+      ],
+      [
+        "table",
+        [
+          [
+            "Standard",
+            "Purpose"
+          ],
+          [
+            "FIPS 203 / ML-KEM",
+            "Establish shared cryptographic key material."
+          ],
+          [
+            "FIPS 204 / ML-DSA",
+            "Create and verify digital signatures."
+          ],
+          [
+            "FIPS 205 / SLH-DSA",
+            "An alternative standardized digital signature approach."
+          ]
+        ]
+      ],
+      [
+        "p",
+        "These standards serve different roles. They are not a reason for ordinary users to build their own encryption implementations. Reliable deployment depends on vetted products, correctly implemented protocols and professional assessment."
+      ],
+      [
+        "h2",
+        "A sensible watchlist for 2027"
+      ],
+      [
+        "p",
+        "Consumers should keep browser, operating-system and application security updates current. Organizations can identify what sensitive information they hold and ask qualified security teams about the cryptography used, dependencies, upgrade plans and vendor support. Follow official standards news rather than guessing a date for a quantum breakthrough. NIST's December statement notes that its transition timelines may be revised, so use the latest guidance for decisions."
+      ],
+      [
+        "sources",
+        [
+          [
+            "NIST — Post-quantum standards and project",
+            "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+          ],
+          [
+            "NIST — Transition guidelines, October 27, 2026",
+            "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+          ],
+          [
+            "NIST — December 3, 2026 statement",
+            "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "solid-state-batteries-2027",
+    "title": "Solid-state batteries: what needs to happen before the next EV breakthrough",
+    "category": "Future tech",
+    "date": "2026-12-26",
+    "minutes": 5,
+    "color": "green",
+    "visual": "12 / ENERGY\nBEYOND LIQUID",
+    "excerpt": "Solid-state battery development is moving toward larger manufacturing trials. Here are the milestones worth following instead of unverified range promises.",
+    "keywords": [
+      "solid state batteries 2027",
+      "EV battery technology",
+      "Toyota solid state battery",
+      "future energy storage"
+    ],
+    "body": [
+      [
+        "intro",
+        "All-solid-state batteries are frequently discussed as a potential next step for electric vehicles. Their central idea is to replace the liquid electrolyte used in conventional lithium-ion cells with a solid material. Laboratory results are exciting, but a battery that works in a test cell is not necessarily one that can be manufactured affordably for millions of vehicles."
+      ],
+      [
+        "h2",
+        "What progress is confirmed?"
+      ],
+      [
+        "p",
+        "Toyota and Idemitsu announced a collaboration in 2023, with an initial goal of introducing solid-state batteries for electric vehicles in 2027–2028. In January 2026, Idemitsu announced that construction had started on a larger pilot production facility for solid electrolyte materials. The company targeted construction completion in 2027. These are announced industrial plans; actual timing, vehicle availability and production volume may change."
+      ],
+      [
+        "h2",
+        "Why the architecture is interesting"
+      ],
+      [
+        "p",
+        "Solid electrolytes create different design possibilities and may help researchers pursue higher energy density, better durability or shorter charging times. Outcomes depend on the materials, the complete cell, its operating conditions and the battery pack design. Not every solid-state battery will deliver all of the proposed advantages."
+      ],
+      [
+        "h2",
+        "The hard part is turning a prototype into a product"
+      ],
+      [
+        "table",
+        [
+          [
+            "Milestone",
+            "What it tells buyers"
+          ],
+          [
+            "Repeatable pilot production",
+            "Whether the manufacturing process can be reproduced beyond a lab."
+          ],
+          [
+            "Validated cycle life",
+            "How reliably cells retain useful capacity with repeated use."
+          ],
+          [
+            "Pack-level performance",
+            "How cells behave in a real vehicle system, not only in isolation."
+          ],
+          [
+            "Volume and cost",
+            "Whether the technology can be supplied competitively at meaningful scale."
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "What consumers should watch"
+      ],
+      [
+        "p",
+        "Look for verified production milestones, independently documented tests, actual vehicle specifications and warranty information. A single headline about charging speed or maximum driving range is not enough to assess practical value. If buying an EV today, evaluate the vehicle, charging network and total ownership needs that exist today. An announced future battery technology is not a reason to postpone a purchase automatically."
+      ],
+      [
+        "h2",
+        "The outlook"
+      ],
+      [
+        "p",
+        "The next few years will reveal whether industrial supply chains and cell manufacturing mature alongside the underlying science. The strongest signal is not a concept render but the combination of validated performance, repeatable production and commercially available products."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Toyota — Solid-state collaboration and initial 2027–2028 objective",
+            "https://global.toyota/en/newsroom/corporate/39865919.html"
+          ],
+          [
+            "Toyota — Certified development and production plans",
+            "https://global.toyota/en/newsroom/corporate/41100223.html"
+          ],
+          [
+            "Idemitsu — January 29, 2026 pilot facility release (PDF)",
+            "https://www.idemitsu.com/jp/news/2025/260129_en.pdf"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
     "slug": "gemini-notebook-verify-sources",
     "title": "How to use Gemini Notebook to compare documents and verify the answers",
     "category": "AI workflows",
