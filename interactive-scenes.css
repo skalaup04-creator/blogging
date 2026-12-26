@@ -1,0 +1,43 @@
+/* ToolCurrent: independently layered, responsive conceptual exhibition. */
+.tech-showcase{--gold:#e8c58b;--silver:#e6e5e1;--ink:#121312;position:relative;isolation:isolate;display:grid;grid-template-columns: minmax(0, .85fr) minmax(0,1.35fr);min-height:565px;margin:30px 0 48px;border:1px solid #6e6454;border-radius:22px;overflow:hidden;background:#111311;color:#fff;box-shadow:0 18px 52px #17130b22}
+.tech-welcome{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:clamp(26px,4vw,54px);position:relative;z-index:4;background:linear-gradient(110deg,#111311 65%,#111311e8);border-right:1px solid #8b77533d}
+.tech-welcome .eyebrow{color:var(--gold);font-size:.73rem;letter-spacing:.16em;margin-bottom:14px}
+.tech-welcome h1{font-family:Georgia,serif;font-size:clamp(2.85rem,5.2vw,5rem);line-height:1.03;letter-spacing:-.05em;margin:0 0 20px;color:#fff;font-weight:650}
+.tech-welcome h1 em{color:var(--gold);font-weight:400}
+.tech-welcome p{font-size:1.03rem;line-height:1.65;color:#d6d3cc;margin:0 0 20px;max-width:28rem}
+.tech-welcome .tech-name{margin-top:12px;font-size:.83rem;line-height:1.5;color:#ece6d9}
+.tech-name strong{display:block;font-size:1.1rem;color:white}
+.tech-welcome .primary{background:var(--gold);color:#181711;align-self:flex-start}
+.scene-stage{position:relative;min-width:0;min-height:565px;overflow:hidden;background:#252522;isolation:isolate;touch-action:pan-y;perspective:1100px}
+.scene-deck{position:absolute;inset:0;opacity:0;transition:opacity var(--scene-time,700ms) ease;pointer-events:none;overflow:hidden}
+.scene-deck.is-visible{opacity:1}
+.scene-bg{position:absolute;width:100%;height:100%;object-fit:cover;object-position:var(--bg-pos,center);filter:brightness(var(--brightness,.88));transform:scale(1.035);transition:transform 800ms ease}
+.scene-deck.is-visible .scene-bg{transform:scale(1.005)}
+.scene-shade{position:absolute;inset:0;background:linear-gradient(0deg,#080908 0%,transparent 38%),linear-gradient(90deg,#15161366,transparent 34%);opacity:var(--shade,.55)}
+.scene-tech{position:absolute;width:var(--tech-width,40%);max-height:68%;object-fit:contain;left:var(--tech-x,66%);bottom:13%;transform:translateX(-50%);filter:drop-shadow(0 12px 7px #0008);z-index:1}
+.scene-ground{position:absolute;left:var(--person-x,39%);bottom:11%;width:33%;height:8%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse,#0009,transparent 68%);filter:blur(7px)}
+.scene-person{position:absolute;left:var(--person-x,39%);bottom:10%;height:var(--person-h,82%);width:auto;aspect-ratio:760/1140;z-index:2;transform:translateX(-50%) perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-origin:50% 80%;transition:transform 170ms ease;will-change:transform}
+.scene-person img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;filter:drop-shadow(0 9px 12px #0005);transition:opacity 280ms ease}
+.scene-person .smile{opacity:0}.scene-person.has-smile.show-smile .neutral{opacity:0}.scene-person.has-smile.show-smile .smile{opacity:1}
+.scene-tag{position:absolute;top:16px;left:16px;z-index:4;background:#141513d9;border:1px solid #beaa7b75;padding:7px 10px;color:#f2dfba;border-radius:6px;font-size:.68rem;letter-spacing:.1em;font-weight:700}
+.scene-caption{position:absolute;bottom:0;left:0;right:0;z-index:4;background:linear-gradient(0deg,#0e0f0ff5,#111311cd 69%,transparent);padding:45px 22px 16px;pointer-events:none}
+.scene-caption h2{font:600 clamp(1.4rem,2.6vw,2rem)/1.13 Georgia,serif;color:#ffedd3;margin:0 0 5px}
+.scene-caption p{font-size:.8rem;color:#e1ddd6;margin:0 0 10px;max-width:38rem}
+.scene-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;pointer-events:auto}
+.scene-controls[hidden]{display:none}
+.scene-controls button,.scene-controls select{background:#161717;color:#fff;border:1px solid #a2947d;font:600 .8rem/1.2 system-ui,sans-serif;border-radius:6px;min-height:38px;padding:8px 12px}
+.scene-controls button:hover,.scene-controls select:hover{border-color:var(--gold);color:var(--gold)}
+.scene-controls button:focus-visible,.scene-controls select:focus-visible{outline:3px solid #ffdf99;outline-offset:3px}
+.scene-controls select{max-width:190px;width:auto;flex:1 1 125px}
+.scene-count{font-size:.75rem;color:#ecdec7;font-variant-numeric:tabular-nums;min-width:44px;text-align:center}
+.scene-concept{font-size:.66rem!important;color:#c9c4b8!important;margin:0 0 8px!important}
+.scene-controls button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:850px){.tech-showcase{grid-template-columns:1fr;min-height:0}.tech-welcome{padding:28px;border-right:0;border-bottom:1px solid #8b77533d}.tech-welcome h1{font-size:clamp(2.7rem,7vw,4.8rem);max-width:12em}.tech-welcome p{margin-bottom:17px}.tech-name{display:none}.scene-stage{min-height:0;height:clamp(420px,76vw,570px)}.scene-person{left:39%;height:min(var(--person-h,82%),80%);bottom:15%}.scene-tech{left:70%;bottom:21%;width:min(var(--tech-width,42%),43%)}.scene-ground{bottom:15%}.scene-caption{padding:35px 14px 14px}}
+@media(max-width:420px){.tech-showcase{margin-top:16px;border-radius:14px}.tech-welcome{padding:22px}.scene-stage{height:440px}.scene-person{left:33%;height:67%;bottom:23%}.scene-tech{left:71%;width:52%;bottom:29%}.scene-ground{bottom:23%;left:33%}.scene-caption p{font-size:.75rem}.scene-controls{gap:5px}.scene-controls button{padding:8px 10px}.scene-controls select{max-width:145px;flex-basis:105px}.scene-count{min-width:34px}.scene-tag{top:10px;left:10px}}
+@media(prefers-reduced-motion:reduce){.tech-showcase *{animation:none!important;transition:none!important}.scene-person{transform:translateX(-50%)!important}.scene-bg{transform:none!important}}
+/* Keep feet and exhibit equipment above the caption/control zone. */
+.scene-person{bottom:21%;height:min(var(--person-h,82%),74%)}
+.scene-tech{bottom:22%}
+.scene-ground{bottom:21%}
+@media(max-width:850px){.scene-person{bottom:24%;height:min(var(--person-h,82%),70%)}.scene-tech{bottom:25%;width:min(var(--tech-width,42%),60%)}.scene-ground{bottom:24%}}
+@media(max-width:420px){.scene-person{bottom:28%;height:66%}.scene-tech{bottom:30%;width:min(var(--tech-width,42%),60%)}.scene-ground{bottom:28%}}
