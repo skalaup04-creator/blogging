@@ -21,3 +21,29 @@ html[data-theme=dark]{--bg:#101112;--panel:#191b1c;--ink:#f1f1ec;--muted:#b0b7b4
 .theme-btn{display:none!important}
 .artwork.violet{background:#2b2941;color:#e1dafa}.artwork.blue{background:#203942;color:#d6f0f5}.artwork.orange{background:#412e27;color:#f4d3bd}.artwork.green{background:#323b27;color:#e2efbf}
 .filter.active{background:#274b42;border-color:#477568}
+
+
+/* Article sharing: local icons, accessible controls, responsive dark styling. */
+.article-sharing{margin:22px 0 28px;padding:15px 0 17px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.share-heading{font-family:var(--font);font-size:14px;font-weight:750;color:var(--ink);margin-bottom:10px}
+.social-share-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:7px}
+.social-share-item{display:inline-flex;min-height:44px;align-items:center;justify-content:flex-start;gap:8px;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--ink)!important;font-family:var(--font);font-size:12px;font-weight:650;line-height:1.25;text-align:left;text-decoration:none!important;white-space:nowrap}
+.social-share-item:hover{border-color:var(--accent);background:#242d2b;color:var(--strong)!important}
+.social-share-item:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.social-mark{display:inline-flex;width:22px;height:22px;flex:0 0 22px;align-items:center;justify-content:center;border-radius:5px;background:#3a4542;color:#fff;font-family:Arial,sans-serif;font-weight:750;font-size:17px;line-height:1}
+.social-mark svg{width:18px;height:18px;display:block;flex:none}
+.social-facebook{background:#1877f2;font-size:23px;font-weight:900;padding-top:3px}
+.social-pinterest{background:#e60023;font:bold italic 19px Georgia,serif}
+.social-linkedin{background:#0a66c2;font-size:16px}
+.social-whatsapp{background:#187e46}
+.social-instagram{background:linear-gradient(140deg,#8e3cc7,#b8276c,#be6d26)}
+.social-tiktok,.social-x{background:#08090a}
+.social-telegram{background:#197eab}
+.social-reddit{background:#cf390d}
+.article-sharing .share-note,.article-sharing .share-feedback{font-family:var(--font);font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.article-sharing .share-feedback{color:var(--strong)}
+.article-sharing .share-note a{color:var(--strong);text-decoration:underline;text-underline-offset:2px}
+.article-sharing .share-manual{width:100%;margin-top:9px;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:14px}
+.article-sharing [hidden]{display:none!important}
+@media(max-width:480px){.social-share-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.social-share-item{font-size:11px;gap:5px;padding:6px 5px;justify-content:flex-start}.social-mark{width:19px;height:19px;flex-basis:19px;font-size:16px}.social-mark svg{height:16px;width:16px}.social-facebook{font-size:20px}.social-linkedin{font-size:14px}}
+@media(max-width:350px){.social-share-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
