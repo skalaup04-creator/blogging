@@ -35,3 +35,6 @@
 .hero-motion{display:none!important}
 .founder-credit{background:#101514ed;border-color:#404844;backdrop-filter:none}
 .founder-credit span{color:#b5d5c7}
+
+/* Keep the top of the portrait in frame on all screen sizes. */
+.founder-photo{object-position:center top}
