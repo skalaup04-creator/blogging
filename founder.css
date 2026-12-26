@@ -27,3 +27,11 @@
 @media(max-width:650px){.founder-hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;margin:20px 0 32px;border-radius:18px}.founder-visual{position:relative;inset:auto;width:100%;height:clamp(300px,86vw,440px);flex:none}.founder-photo{object-position:center 25%}.founder-hero:after{display:none}.founder-copy{max-width:none;padding:30px 25px 34px}.founder-copy h1{font-size:clamp(2.65rem,11vw,4.2rem);max-width:none}.founder-copy p{margin-bottom:22px}.founder-copy .eyebrow{margin-bottom:15px}.founder-credit{right:11px;bottom:12px}.founder-credit span{font-size:.69rem}.hero-motion:before{left:auto;right:-270px;bottom:-285px}.hero-motion:after{display:none}}
 @media(prefers-reduced-motion:reduce){.founder-photo,.founder-copy,.hero-motion:before,.hero-motion:after{animation:none!important}.founder-primary,.founder-secondary{transition:none!important}}
 
+
+/* Keep the portrait static and preserve the original office background. */
+.founder-hero{background:#111514;box-shadow:none;border-color:#333a37}
+.founder-hero:after{background:linear-gradient(90deg,#111514 0%,#111514 38%,#111514f0 45%,#1115144d 59%,transparent 76%),linear-gradient(0deg,#0a0e0da6,transparent 35%)}
+.founder-photo,.founder-copy{animation:none!important;transform:none!important}
+.hero-motion{display:none!important}
+.founder-credit{background:#101514ed;border-color:#404844;backdrop-filter:none}
+.founder-credit span{color:#b5d5c7}
