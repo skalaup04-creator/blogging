@@ -1,5 +1,267 @@
 [
   {
+    "slug": "gemini-helium-ai-workflows",
+    "title": "Gemini Helium explained: what Google’s new AI model means for everyday work",
+    "seo_title": "Gemini Helium: What Changed and How to Evaluate It",
+    "excerpt": "Google introduced Gemini Helium on December 18. Learn where it is rolling out, what its speed claims mean, and how to evaluate it on a real task.",
+    "category": "AI workflows",
+    "date": "2026-12-27",
+    "author": "Salman Dawt",
+    "minutes": 4,
+    "color": "violet",
+    "visual": "AI / MODEL UPDATE\nGemini Helium",
+    "keywords": [
+      "Gemini Helium",
+      "Google AI model",
+      "AI workflow evaluation"
+    ],
+    "labels": [
+      "AI news",
+      "Google Gemini"
+    ],
+    "cover_concept": "Original geometric parallel workflow illustration, violet and pale lavender, with a Helium label; not an official product image.",
+    "promotion_draft": "Google’s new Gemini model is designed for frequent, multi-step work. Here is a practical way to evaluate it without confusing vendor benchmarks with results on your own tasks.",
+    "body": [
+      [
+        "intro",
+        "Google announced Gemini Helium on December 18, 2026, positioning the model for frequent tasks and workflows that require multiple steps. On December 23, it updated the announcement with a separate cybersecurity offering for approved program accounts. For most readers, the important question is not whether Helium tops a benchmark, but whether it can help finish everyday work with fewer corrections."
+      ],
+      [
+        "h2",
+        "What is changing?"
+      ],
+      [
+        "p",
+        "Google describes Helium as a model focused on efficient execution, including everyday assistance, software development and coordinated subtasks. It reported that its default reasoning configuration matched the highest intelligence result it had measured for Gemini Hydrogen while using substantially fewer generated tokens. These are Google’s reported evaluation results, not independent ToolCurrent tests. A benchmark cannot tell you how well a particular spreadsheet, codebase or document will be handled."
+      ],
+      [
+        "h2",
+        "Where can you access it?"
+      ],
+      [
+        "p",
+        "The launch announcement lists a rollout across the Gemini application, Google AI Studio, the Gemini API and several business and developer products. Google Search AI Mode availability is described for eligible paid AI subscribers. Rollouts, regions, account eligibility and limits may vary. Check the model selector and the applicable service terms before assuming access. API use can incur charges; the announcement lists paid token pricing. You do not need to start a paid account to follow this evaluation method."
+      ],
+      [
+        "h2",
+        "Try a small, measurable workflow"
+      ],
+      [
+        "p",
+        "Suppose you have six fictional equipment requests from a project team. Ask your currently available AI model to create a table with item, owner, requested date, conflicting information and missing details. Use a copy of the same text for each model and avoid confidential work records. Do not allow either model to send messages, write to a shared drive or make purchases."
+      ],
+      [
+        "code",
+        "Convert the sample requests into a table. Preserve each item and date exactly. Mark missing owners as UNKNOWN. List any conflicts separately. Do not invent details or contact anyone. End with a checklist I can use to verify the table against the input."
+      ],
+      [
+        "h2",
+        "Compare the output, not the marketing"
+      ],
+      [
+        "table",
+        [
+          [
+            "Measure",
+            "What to record"
+          ],
+          [
+            "Accuracy",
+            "Count correctly extracted fields and invented fields"
+          ],
+          [
+            "Completion",
+            "Count requests omitted or incorrectly merged"
+          ],
+          [
+            "Review time",
+            "Measure how long correction takes"
+          ],
+          [
+            "Control",
+            "Check whether the model stayed within instructions"
+          ],
+          [
+            "Cost",
+            "Use actual usage and pricing records only, if applicable"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "Run the comparison twice with different fictional inputs. Keep the prompt and source material identical for each comparison and record the date and model name. A quick response that needs significant correction can be less useful than a slower accurate response. If access is unavailable, save the workflow and try it when the rollout reaches your account."
+      ],
+      [
+        "h2",
+        "What this means for your workflow"
+      ],
+      [
+        "p",
+        "Use fast models for bounded, reversible tasks such as drafting checklists and extracting fields. Keep a human review step for decisions or external actions. When an AI model produces a result that cites supporting files, trace a sample of claims to the original files before using the output. ToolCurrent has not independently tested Helium and does not claim benchmark performance on personal workflows."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google — Introducing Gemini Helium (December 18; updated December 23)",
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          ],
+          [
+            "ToolCurrent — Verify source-based AI answers",
+            "https://skalaup04-creator.github.io/blogging/gemini-notebook-verify-sources.html"
+          ],
+          [
+            "ToolCurrent — Turn a brief into a checklist",
+            "https://skalaup04-creator.github.io/blogging/ai-workflow-project-checklist.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "highlight-duplicates-google-sheets",
+    "title": "How to highlight duplicate values in Google Sheets without deleting rows",
+    "seo_title": "Highlight Duplicates in Google Sheets Without Deleting Rows",
+    "excerpt": "Use a custom conditional formatting formula to flag repeated codes, ignore empty cells and review duplicates before making changes to your data.",
+    "category": "Software guides",
+    "date": "2026-12-27",
+    "author": "Salman Dawt",
+    "minutes": 5,
+    "color": "green",
+    "visual": "SHEETS / DATA REVIEW\nHighlight duplicates",
+    "keywords": [
+      "highlight duplicates Google Sheets",
+      "conditional formatting duplicates",
+      "COUNTIF duplicates"
+    ],
+    "labels": [
+      "Google Sheets",
+      "Data cleanup"
+    ],
+    "cover_concept": "Green and cream spreadsheet-inspired graphic with two repeated cells highlighted and a magnifying circle; original editorial illustration.",
+    "promotion_draft": "Before removing duplicates in Google Sheets, highlight them first. This copyable formula marks repeated values without deleting a single row.",
+    "body": [
+      [
+        "intro",
+        "A duplicate item code can represent a mistake, a repeat purchase or the same product in two warehouses. Deleting repeated rows before checking their meaning can damage a useful spreadsheet. Conditional formatting lets you highlight repeated values visually without changing their contents. Here is a reproducible example for a review sheet."
+      ],
+      [
+        "h2",
+        "Set up the sample"
+      ],
+      [
+        "p",
+        "Create a new spreadsheet and enter the following fictional data in columns A and B. The first row contains headings. You can paste the tab-separated example directly into cell A1. Keep any real source data in a separate untouched tab."
+      ],
+      [
+        "code",
+        "Item code\tLocation\nA-101\tNorth\nB-205\tEast\nA-101\tSouth\nC-307\tNorth\n\tEast\nB-205\tEast"
+      ],
+      [
+        "h2",
+        "Highlight repeated codes without highlighting blanks"
+      ],
+      [
+        "p",
+        "Select A2:A100. In the Format menu, open Conditional formatting and choose the custom formula option for a single-color rule. Enter the formula below and choose a contrasting fill color. Apply the rule to the selected range and save it. The formula is written for English-language spreadsheet settings; some locales use semicolons instead of commas."
+      ],
+      [
+        "code",
+        "=AND(A2<>\"\",COUNTIF($A$2:$A$100,A2)>1)"
+      ],
+      [
+        "p",
+        "The first condition excludes empty entries. The absolute references keep the search range fixed; the relative A2 reference changes for each row. The count must be greater than one to activate the highlight. In the sample, A-101 and B-205 each appear twice, so all four matching cells should be highlighted. C-307 and the blank code should not be marked."
+      ],
+      [
+        "h2",
+        "Highlight an entire row instead"
+      ],
+      [
+        "p",
+        "If you need to review location and other details alongside a repeated code, apply a new rule to A2:B100. The dollar sign before column A tells Sheets to test the code even while formatting cells in other columns. Remove the earlier rule if two overlapping rules make the results unclear."
+      ],
+      [
+        "code",
+        "=AND($A2<>\"\",COUNTIF($A$2:$A$100,$A2)>1)"
+      ],
+      [
+        "h2",
+        "Check repeated combinations of code and location"
+      ],
+      [
+        "p",
+        "A repeated code in different warehouses may be valid. To investigate records with both the same code and the same location, use COUNTIFS and select A2:B100. The following rule should mark the two B-205 East records, but not the two A-101 records because their locations differ."
+      ],
+      [
+        "code",
+        "=AND($A2<>\"\",$B2<>\"\",COUNTIFS($A$2:$A$100,$A2,$B$2:$B$100,$B2)>1)"
+      ],
+      [
+        "h2",
+        "Troubleshoot common problems"
+      ],
+      [
+        "table",
+        [
+          [
+            "Symptom",
+            "Check"
+          ],
+          [
+            "Header is marked",
+            "Start the range and formula at row 2"
+          ],
+          [
+            "Empty cells are marked",
+            "Keep the nonblank condition"
+          ],
+          [
+            "New rows are not marked",
+            "Expand both the applied range and formula range"
+          ],
+          [
+            "Similar text is not marked",
+            "Inspect spaces and inconsistent codes"
+          ],
+          [
+            "Unrelated rows are marked",
+            "Confirm the row and column references align"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "COUNTIF criteria are not case-sensitive and can interpret wildcard characters, so do not use this alone for identifiers containing literal wildcard characters or where case matters. Review unusual values manually or use a dedicated exact-match workflow. Never treat highlighting as proof that a record should be deleted."
+      ],
+      [
+        "h2",
+        "Finish the review"
+      ],
+      [
+        "p",
+        "Add a review column beside the data and mark each repeated record KEEP, CHECK or REMOVE only after confirming it against the source. If you later remove rows, document the reason and compare row counts before and after. For broader cleanup steps, see our companion CSV guide. The fictional examples above explain expected results; they are not a claim of a live product test."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google Docs Editors Help — Conditional formatting",
+            "https://support.google.com/docs/answer/78413?hl=en"
+          ],
+          [
+            "Google Docs Editors Help — COUNTIF",
+            "https://support.google.com/docs/answer/3093480?hl=en"
+          ],
+          [
+            "ToolCurrent — Clean a messy CSV in Google Sheets",
+            "https://skalaup04-creator.github.io/blogging/clean-messy-csv-google-sheets.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
     "slug": "dubai-flying-taxis-2027",
     "title": "Dubai flying taxis: the 10-minute airport journey taking shape for 2027",
     "seo_title": "Dubai Flying Taxis: 2027 Launch and Route",
