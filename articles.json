@@ -1,5 +1,319 @@
 [
   {
+    "slug": "chatgpt-gemini-claude-project-brief",
+    "title": "ChatGPT vs Gemini vs Claude for project briefs",
+    "seo_title": "ChatGPT vs Gemini vs Claude for project briefs",
+    "category": "Tool comparisons",
+    "color": "violet",
+    "visual": "20 / COMPARE\nONE BRIEF, THREE TOOLS",
+    "excerpt": "Use a sample exhibition brief and a five-point answer key to choose an AI assistant for your team’s actual work.",
+    "keywords": [
+      "ChatGPT vs Gemini vs Claude",
+      "AI project briefs"
+    ],
+    "body": [
+      [
+        "intro",
+        "A client writes that the stand must be ready by Thursday. The venue says access starts on Friday. A polished schedule that quietly picks one date could cost the team a wasted trip. That conflict makes a useful first test for an AI assistant."
+      ],
+      [
+        "h2",
+        "Start with the files you already use"
+      ],
+      [
+        "p",
+        "Choose a starting point based on where the brief lives and what your colleague needs next. This comparison uses documented capabilities and a repeatable exercise. ToolCurrent has not run a head-to-head benchmark."
+      ],
+      [
+        "table",
+        [
+          [
+            "Your starting point",
+            "Try first",
+            "What to check"
+          ],
+          [
+            "A sketch and a short written brief",
+            "ChatGPT",
+            "Upload the image and ask which dimensions are unreadable. Free accounts have usage limits."
+          ],
+          [
+            "A specification in Google Drive",
+            "Gemini",
+            "Attach the relevant file. Check whether your Workspace administrator allows access."
+          ],
+          [
+            "A handover register in Excel",
+            "Claude",
+            "Request a downloadable workbook. Open it and check the cells, formulas and dates."
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "Give each assistant exactly the same job"
+      ],
+      [
+        "p",
+        "Start a fresh conversation in each tool. Paste the example below without adding hints. Use the same language and ask for the same deliverable. Record the model and plan shown in each account so you can repeat the comparison later."
+      ],
+      [
+        "code",
+        "Prepare a handover table with task, owner, deadline and blocker. Quote the evidence for every deadline. Mark missing values unknown. End with one question for the client.\n\nBrief: The exhibition stand measures 6 m × 3 m. Sara will approve the artwork by Tuesday. The client wants installation complete by Thursday. The venue permits access from Friday. The graphics supplier needs two working days after approval. No installer has been named."
+      ],
+      [
+        "h2",
+        "Score the answer out of five"
+      ],
+      [
+        "p",
+        "Award one point each for identifying the Thursday–Friday conflict, assigning only artwork approval to Sara, leaving the installer unknown, preserving the supplier’s two-working-day condition and asking which installation or access date can change. If an answer invents a confirmed installation slot, stop there and correct it before sharing."
+      ],
+      [
+        "p",
+        "For a tie, time the edits needed to get a usable handover. A three-minute cleanup repeated across ten briefs costs half an hour. That is a more useful deciding factor for a busy coordinator than how confident the first paragraph sounds."
+      ],
+      [
+        "sources",
+        [
+          [
+            "OpenAI free tier",
+            "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+          ],
+          [
+            "Google Gemini file attachments",
+            "https://support.google.com/gemini/answer/14903178?hl=en-12"
+          ],
+          [
+            "Claude file creation",
+            "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+          ],
+          [
+            "Turn a brief into a checklist",
+            "https://skalaup04-creator.github.io/blogging/ai-workflow-project-checklist.html"
+          ]
+        ]
+      ]
+    ],
+    "date": "2026-12-27",
+    "minutes": 3
+  },
+  {
+    "slug": "free-ai-tools-design-engineering",
+    "title": "Free AI tools for designers and engineers",
+    "seo_title": "Free AI tools for designers and engineers",
+    "category": "AI workflows",
+    "color": "green",
+    "visual": "19 / DESIGN\nCONCEPT TO HANDOVER",
+    "excerpt": "Work through a sample signage job with Adobe Firefly, ChatGPT and Claude, from a client concept to a checked quantity sheet.",
+    "keywords": [
+      "free AI tools for designers",
+      "engineering workflows"
+    ],
+    "body": [
+      [
+        "intro",
+        "Imagine a café needs three wall signs. The client wants to choose a finish, the workshop wants dimensions, and the estimator needs quantities. The same picture cannot answer all three questions. Here is how to split the work across three tools with free access."
+      ],
+      [
+        "h2",
+        "Adobe Firefly for a finish comparison"
+      ],
+      [
+        "p",
+        "Start with one camera angle and one lighting condition. Make two versions of the same scene, changing only the finish. This lets the client judge contrast without being distracted by a different room or angle. Firefly offers free generations, subject to limits."
+      ],
+      [
+        "code",
+        "Front elevation of a small café counter, warm grey plaster wall, blank rectangular sign with brushed brass face, soft daylight from the left, straight-on architectural photograph. No lettering or logos. Keep the wall and lighting unchanged for a second version with a matte black face."
+      ],
+      [
+        "p",
+        "Add the approved logo separately in your design software. Label the image as a concept. Confirm colour and reflectivity against physical samples before ordering material."
+      ],
+      [
+        "h2",
+        "ChatGPT for missing information"
+      ],
+      [
+        "p",
+        "Use a fictional sketch or a drawing you have permission to upload. Ask ChatGPT to separate observed details from assumptions. In a signage job, a blank space behind a sign says little about the actual wall construction."
+      ],
+      [
+        "code",
+        "List only the dimensions explicitly written on this sketch. Put unclear figures in a separate list. Draft questions about wall substrate, cable access, finish and mounting. Do not infer dimensions from the picture."
+      ],
+      [
+        "h2",
+        "Claude for a quantity sheet you can check"
+      ],
+      [
+        "p",
+        "Ask Claude to generate an Excel file with quantity, width in millimetres, height in millimetres and total face area in square metres. Keep the formula visible. For quantity in A2, width in B2 and height in C2, the formula is =A2*B2*C2/1000000."
+      ],
+      [
+        "table",
+        [
+          [
+            "Sign",
+            "Quantity",
+            "Size in mm",
+            "Face area"
+          ],
+          [
+            "Main panel",
+            "1",
+            "2400 × 600",
+            "1.44 m²"
+          ],
+          [
+            "Menu panel",
+            "2",
+            "900 × 600",
+            "1.08 m²"
+          ],
+          [
+            "Total",
+            "3",
+            "—",
+            "2.52 m²"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "Change the menu quantity to three. The total should become 3.06 m². A number that stays at 2.52 suggests a fixed value or a broken reference. This calculation covers the flat faces only. Returns, cutting waste, stock sizes and fixing details need their own review."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Adobe Firefly free access",
+            "https://www.adobe.com/products/firefly/"
+          ],
+          [
+            "OpenAI free tier",
+            "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+          ],
+          [
+            "Claude file creation",
+            "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+          ],
+          [
+            "Check free tool limits",
+            "https://skalaup04-creator.github.io/blogging/choose-free-ai-tool.html"
+          ]
+        ]
+      ]
+    ],
+    "date": "2026-12-27",
+    "minutes": 3
+  },
+  {
+    "slug": "dubai-smart-city-signals-maps-grid",
+    "title": "Dubai’s smart city in traffic, maps and power",
+    "seo_title": "Dubai’s smart city in traffic, maps and power",
+    "category": "Dubai Innovation",
+    "color": "blue",
+    "visual": "18 / DUBAI\nSIGNALS, MAPS & POWER",
+    "excerpt": "Three Dubai infrastructure projects show how city teams use AI, digital twins and automation, and which outcomes residents can measure.",
+    "keywords": [
+      "Dubai smart city",
+      "Dubai digital twin",
+      "adaptive traffic signals"
+    ],
+    "body": [
+      [
+        "intro",
+        "On a drive through Dubai, a green light is easy to spot. The decision behind its timing is harder to see. Three public infrastructure projects offer a useful way to understand what a smart city actually does, from planning a junction to responding to a power interruption."
+      ],
+      [
+        "h2",
+        "Traffic signals that adapt to demand"
+      ],
+      [
+        "p",
+        "Dubai’s Roads and Transport Authority describes UTC-UX Fusion as an adaptive traffic signal project that uses AI features and digital twin simulation. A digital twin is a model of a real system that planners can use to explore how it might behave under different conditions."
+      ],
+      [
+        "p",
+        "Consider a junction outside an exhibition hall. At closing time, one exit fills with cars while the opposite approach stays quiet. A useful simulation would compare alternative signal timings against the usual plan. It should include the queue at the next junction and the time pedestrians wait to cross. Otherwise, an apparent improvement might simply move the delay down the road."
+      ],
+      [
+        "h2",
+        "A city map that connects different records"
+      ],
+      [
+        "p",
+        "Dubai Municipality and the Dubai Land Department have described work to bring property and geospatial information together through a digital twin. For a project team, the value of that connection depends on whether the map and property records describe the same place at the same time."
+      ],
+      [
+        "p",
+        "For example, a designer planning a shopfront might use a city model to understand the relationship between a building entrance and the pavement. The team would still need to verify the actual opening on site. A drawing based on an older façade could miss a recently installed column or canopy."
+      ],
+      [
+        "h2",
+        "Restoring electricity after a fault"
+      ],
+      [
+        "p",
+        "In June 2026, DEWA reported implementation of its Automatic Smart Grid Restoration System within its distribution division. The stated aim is to automate decisions involved in restoring service. The announcement describes an implementation in progress. It does not establish a guaranteed restoration time for every neighbourhood."
+      ],
+      [
+        "table",
+        [
+          [
+            "Project",
+            "What to measure",
+            "Useful comparison"
+          ],
+          [
+            "Adaptive signals",
+            "Peak travel and pedestrian wait times",
+            "Similar event days on the same route"
+          ],
+          [
+            "City digital twin",
+            "Record discrepancies and update delays",
+            "The same plots before and after integration"
+          ],
+          [
+            "Grid restoration",
+            "Duration of interruptions",
+            "Similar faults across comparable areas"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "These are suggested measures, not reported results. When reading the next project announcement, look for the area covered, the comparison period and the people affected. Those details help distinguish a promising trial from a change residents can already experience."
+      ],
+      [
+        "sources",
+        [
+          [
+            "RTA adaptive traffic control project",
+            "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/AllProjects/ongoing-project-details/upgrading%2Bdubai%2Btraffic%2Bcontrol%2Bsystem%2Bto%2Butc%2Bux%2Bfusion"
+          ],
+          [
+            "Dubai Municipality and DLD digital twin partnership",
+            "https://www.dm.gov.ae/%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85-%D8%A7%D9%84%D8%B1%D9%82/"
+          ],
+          [
+            "DEWA smart grid restoration announcement",
+            "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2026/6/dewa-adopts-an-advanced-smart-system-to-enhance"
+          ],
+          [
+            "Dubai’s AI government services",
+            "https://skalaup04-creator.github.io/blogging/dubai-ai-powered-government-2027.html"
+          ]
+        ]
+      ]
+    ],
+    "date": "2026-12-27",
+    "minutes": 3
+  },
+  {
     "slug": "gemini-helium-ai-workflows",
     "title": "Gemini Helium explained: what Google’s new AI model means for everyday work",
     "seo_title": "Gemini Helium: What Changed and How to Evaluate It",
