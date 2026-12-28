@@ -29,9 +29,9 @@ for path in root.glob('*.html'):
    if not (root/u.path).exists(): errors.append((path.name,'broken',v))
   if a.get('property')=='og:image':
    u=urlparse(a['content'])
-   if not (root/u.path.removeprefix('/blogging/')).exists():errors.append((path.name,'image'))
+   if not (root/u.path.lstrip('/')).exists():errors.append((path.name,'image'))
   if t=='link' and a.get('rel')=='canonical':
-   expected='https://skalaup04-creator.github.io/blogging/'+('' if path.name=='index.html' else path.name)
+   expected='https://toolcurrent.skalaup.com/'+('' if path.name=='index.html' else path.name)
    if a.get('href')!=expected: errors.append((path.name,'canonical'))
 for fn in ('sitemap.xml','feed.xml'): ET.parse(root/fn)
 urls=[n.text for n in ET.parse(root/'sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]

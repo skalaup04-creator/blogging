@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape as xml_escape
 from share_markup import share_bar
 ROOT=Path(__file__).resolve().parent
 ap=argparse.ArgumentParser()
-ap.add_argument('--base',default='https://skalaup04-creator.github.io/blogging')
+ap.add_argument('--base',default='https://toolcurrent.skalaup.com')
 ap.add_argument('--output',default='site')
 args=ap.parse_args()
 base=args.base.rstrip('/')
@@ -30,7 +30,7 @@ def doc(title,description,filename,content,jsonld=None,image=None,article=False)
     image=image or base+'/covers/toolcurrent.jpg'
     social=f'<meta property="og:image" content="{e(image)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description)}"><meta name="twitter:image" content="{e(image)}">'
     structured=('<script type="application/ld+json">'+json.dumps(jsonld,ensure_ascii=False).replace('</','<\\/')+'</script>') if jsonld else ''
-    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="#101112"><link rel="canonical" href="{e(canonical)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{e(canonical)}">{social}<meta name="robots" content="index,follow,max-image-preview:large"><link rel="alternate" type="application/rss+xml" title="ToolCurrent" href="./feed.xml"><link rel="icon" href="./favicon.png" type="image/png"><link rel="stylesheet" href="./styles.css?v=20261226-share"><link rel="stylesheet" href="./founder.css?v=20261226-static">{structured}<script src="./app.js?v=20261227-ai-only" defer></script></head><body>{header()}<main id="main">{content}</main>{footer()}</body></html>'''
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-1273275107118710"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="#101112"><link rel="canonical" href="{e(canonical)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{e(canonical)}">{social}<meta name="robots" content="index,follow,max-image-preview:large"><link rel="alternate" type="application/rss+xml" title="ToolCurrent" href="./feed.xml"><link rel="icon" href="./favicon.png" type="image/png"><link rel="stylesheet" href="./styles.css?v=20261226-share"><link rel="stylesheet" href="./founder.css?v=20261226-static">{structured}<script src="./app.js?v=20261227-ai-only" defer></script></head><body>{header()}<main id="main">{content}</main>{footer()}</body></html>'''
 def cover(a):
     return f'<img class="article-cover" src="./covers/{e(a["slug"])}.jpg" width="1200" height="630" alt="{e(a["visual"].splitlines()[1])} — original ToolCurrent editorial illustration" decoding="async" fetchpriority="high">'
 def date(d): return datetime.date.fromisoformat(d).strftime('%b %d, %Y')
@@ -85,6 +85,10 @@ for f in ('styles.css','app.js','favicon.png','founder.css','salman-dawt.webp','
 for f in (ROOT/'covers').glob('*.jpg'):
     (out/'covers').mkdir(exist_ok=True)
     shutil.copyfile(f,out/'covers'/f.name)
+if base == 'https://toolcurrent.skalaup.com':
+    for f in ('CNAME','ads.txt'):
+        if (ROOT/f).resolve() != (out/f).resolve():
+            shutil.copyfile(ROOT/f,out/f)
 for f in ROOT.glob('google*.html'):
     shutil.copyfile(f,out/f.name)
 (out/'.nojekyll').write_text('')
