@@ -32,10 +32,11 @@ jobs:
             git -C reports switch --orphan seo-reports
           fi
           python3 monitor.py
-          cat reports/README.md >> "$GITHUB_STEP_SUMMARY"
           python3 build.py
           python3 validate_site.py | tee -a "$GITHUB_STEP_SUMMARY"
           node --check app.js
+          python3 monitor.py dashboard
+          cat reports/README.md >> "$GITHUB_STEP_SUMMARY"
       - name: Publish with rollback protection
         env:
           GH_TOKEN: ${{ github.token }}

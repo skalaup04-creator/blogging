@@ -13,7 +13,8 @@ base=args.base.rstrip('/')
 out=ROOT/args.output
 out.mkdir(parents=True,exist_ok=True)
 articles=json.loads((ROOT/'articles.json').read_text())
-from seo import ranker, sections
+from seo import ranker, sections, normalize
+normalize(articles)
 score=ranker(articles)
 categories=list(dict.fromkeys(a['category'] for a in articles))
 e=html.escape

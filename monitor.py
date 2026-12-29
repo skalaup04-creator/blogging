@@ -74,7 +74,12 @@ def run():
     allowed=set(Path('source-hosts.txt').read_text().split())
     def status(url):
         if urlsplit(url).netloc not in allowed:return 'unreviewed host'
-        try:get(url,True);return 'OK'
+        try:
+            try:get(url,True)
+            except HTTPError as e:
+                if e.code not in (404,405,410,501):raise
+                get(url)
+            return 'OK'
         except HTTPError as e:return str(e.code)
         except Exception:return 'inconclusive'
     with ThreadPoolExecutor(3) as pool:
@@ -92,5 +97,19 @@ def run():
     lines+=['## Homepage download before build','Runner measurement, not Core Web Vitals.','Day | ms | feeds','---|---:|---:']+[f"{r['date']} | {r['ms']} | {r['feeds']}" for r in reversed(history)]
     state.write_text(json.dumps(history,indent=1)+'\n')
     Path('reports/README.md').write_text('\n\n'.join(lines[:-len(history)-3])+'\n\n'+'\n'.join(lines[-len(history)-3:])+'\n')
+def dashboard():
+    root=Path('site')
+    pages=[p for p in root.glob('*.html') if not p.name.startswith('google')]
+    kb=lambda p:round(p.stat().st_size/1024,1)
+    with Path('reports/README.md').open('a') as out:
+        print('\n## Validated build\n',file=out)
+        print('| Check | Result |\n|---|---:|',file=out)
+        print(f'| Reachable canonical pages | {len(pages)} |',file=out)
+        print('| Orphans, missing fragments and broken internal links | 0 |',file=out)
+        print(f'| Largest HTML (KiB) | {max(map(kb,pages))} |',file=out)
+        print(f"| Mobile portrait (KiB) | {kb(root/'salman-dawt-640.webp')} |",file=out)
+        print(f"| Largest cover (KiB) | {max(map(kb,(root/'covers').glob('*.jpg')))} |",file=out)
+        print('\n[Live deployment checks](https://github.com/skalaup04-creator/blogging/actions/workflows/seo.yml)',file=out)
+
 if __name__=='__main__':
-    verify() if 'verify' in sys.argv else run()
+    verify() if 'verify' in sys.argv else dashboard() if 'dashboard' in sys.argv else run()

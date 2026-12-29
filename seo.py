@@ -3,12 +3,12 @@ import html, re, math, json
 from collections import Counter
 from pathlib import Path
 
-stop=set('and for the a in how to an are with of your this that from without on or is what you can it by as new use more first will about than into its when has now just why out not but was after'.split())
+stop=set('and for the a in how to an are with of your this that from without on or is what you can it by as new use more first will about than into its be been could should would vs try need build real here make keep way most best than all get do there my his her their like at we they our where latest top some when has now just why out not but was after'.split())
 def words(s):
     return [w for w in re.findall('[a-z0-9]+',s.lower()) if len(w)>1 and w not in stop and not w.isdigit()]
 
 def terms(a):
-    return set(words(a['title']+' '+a['excerpt']+' '+' '.join(v for k,v in a['body'] if k=='h2')))
+    return set(words(a['title']+' '+(a.get('excerpt') or '')+' '+' '.join(v for k,v in a['body'] if k=='h2')))
 
 def ranker(articles):
     topics={a['slug']:terms(a) for a in articles}
@@ -35,3 +35,20 @@ def sections(a,render):
         blocks.insert(1 if a['body'][0][0]=='intro' else 0,
             '<details class="guide-index"><summary>In this guide</summary><ol>'+''.join(links)+'</ol></details>')
     return ''.join(blocks)
+
+def normalize(articles):
+    """Recover missing or duplicated snippets using only the article's own text."""
+    seen=set()
+    titles=set()
+    for a in articles:
+        title=' '.join((a.get('seo_title') or '').split())
+        if not title or title.casefold() in titles:
+            title=a['title']
+        titles.add(title.casefold())
+        a['seo_title']=title
+        snippet=' '.join((a.get('excerpt') or '').split())
+        if not snippet or snippet.casefold() in seen:
+            intro=next(v for k,v in a['body'] if k=='intro')
+            snippet=intro if len(intro)<=165 else intro[:161].rsplit(' ',1)[0]+'…'
+        a['excerpt']=snippet
+        seen.add(snippet.casefold())
