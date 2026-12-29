@@ -39,3 +39,48 @@ assert len(urls)==len(titles)
 assert len(set(titles))==len(titles)
 assert not errors,errors
 print(f'{len(titles)} indexable pages; unique titles; all relative links and social cover paths resolve; XML and JSON-LD parse.')
+
+from urllib.parse import urljoin
+base='https://toolcurrent.skalaup.com/'
+assert (root/'CNAME').read_text().strip()==urlparse(base).hostname
+assert (root/'robots.txt').read_text().strip()=='User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml'
+docs={}
+descs=set()
+for path in root.glob('*.html'):
+ if path.name.startswith('google'):continue
+ url=base+('' if path.name=='index.html' else path.name)
+ doc=Doc()
+ doc.feed(path.read_text())
+ docs[url]=doc
+ assert path.stat().st_size<120000,path
+ assert [a.get('href') for t,a in doc.tags if a.get('rel')=='canonical']==[url],url
+ meta={a.get('name'):a.get('content','') for t,a in doc.tags if t=='meta'}
+ assert 'width=device-width' in meta['viewport'] and meta['robots'].startswith('index,follow'),url
+ assert meta['description'].strip() and meta['description'] not in descs,url
+ descs.add(meta['description'])
+ assert doc.title.strip() and any(a.get('src','').startswith('./app.js') for t,a in doc.tags),url
+ for t,a in doc.tags:
+  if t=='img':
+   assert {'alt','width','height'}<=a.keys(),url
+assert len(docs)>=31 and set(urls)==set(docs)
+seen={base}
+todo=[base]
+while todo:
+ url=todo.pop()
+ for t,a in docs[url].tags:
+  if t!='a':continue
+  u=urlparse(urljoin(url,a.get('href','')))
+  if u.hostname!=urlparse(base).hostname:continue
+  target=u._replace(query='',fragment='').geturl()
+  if target.startswith(base+"covers/") and (root/u.path.lstrip("/")).is_file():continue
+  if target==base+'feed.xml':continue
+  assert target in docs,(url,target)
+  if u.fragment:assert any(b.get('id')==u.fragment for _,b in docs[target].tags),(url,u.fragment)
+  if target not in seen:
+   seen.add(target)
+   todo.append(target)
+assert seen==set(docs),set(docs)-seen
+for image in (root/'covers').glob('*.jpg'):
+ assert image.stat().st_size<180000,image
+assert (root/'salman-dawt-640.webp').stat().st_size<100000
+print('Sitemap, directives, metadata, image budgets, fragments and homepage reachability passed.')
