@@ -1,0 +1,42 @@
+name: ToolCurrent SEO
+on:
+  schedule:
+    - cron: '23 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seo.yml', 'articles.json', '*.py', 'daily.sh']
+permissions:
+  contents: write
+  pages: write
+concurrency: toolcurrent-daily
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Research and test public main
+        shell: bash
+        run: |
+          git init -q
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 origin main
+          git checkout -B main FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          if git ls-remote --exit-code origin refs/heads/seo-reports; then
+            git fetch --depth=1 origin seo-reports
+            git worktree add --detach reports FETCH_HEAD
+          else
+            git worktree add --detach --no-checkout reports HEAD
+            git -C reports switch --orphan seo-reports
+          fi
+          python3 monitor.py
+          cat reports/README.md >> "$GITHUB_STEP_SUMMARY"
+          python3 build.py
+          python3 validate_site.py | tee -a "$GITHUB_STEP_SUMMARY"
+          node --check app.js
+      - name: Publish with rollback protection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash daily.sh
