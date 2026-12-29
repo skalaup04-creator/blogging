@@ -89,6 +89,6 @@ form.addEventListener('submit',e=>{e.preventDefault();void ask(input.value)});ro
   const tag = document.createElement('script');
   tag.async = true;
   tag.crossOrigin = 'anonymous';
-  tag.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1273275107118710';
+  tag.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8747879856014425';
   document.head.appendChild(tag);
 })();
