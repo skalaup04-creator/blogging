@@ -6,19 +6,21 @@
 
 Headline overlap with our articles. These counts measure editorial coverage, not search demand.
 
-- techcrunch.com — ai (14), agents (3), security (2), export (1), cryptography (1), gemini (1), google (1), powered (1)
+- techcrunch.com — ai (13), security (2), agents (2), export (1), cryptography (1), gemini (1), google (1), powered (1)
 
-- www.wired.com — review (7), phone (3), google (2), smart (2), battery (1), devices (1), air (1), monitor (1)
+- www.wired.com — review (5), phone (3), ai (2), two (1), pc (1), hard (1), getting (1), government (1)
 
-- blog.google — google (7), gemini (4), ai (3), traffic (2), assistant (1), building (1), cloud (1), agents (1)
+- blog.google — google (6), ai (4), gemini (3), traffic (2), december (1), assistant (1), building (1), cloud (1)
 
 ## Coverage opportunities
 
 Repeated publisher topics covered by one article
 
+- security → post-quantum-cryptography-2027
+
 - agents → dubai-ai-powered-government-2027
 
-- security → post-quantum-cryptography-2027
+- government → dubai-ai-powered-government-2027
 
 - traffic → dubai-smart-city-signals-maps-grid
 
@@ -39,7 +41,7 @@ Related reading emphasis — local relevance only
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-29 | 177 | 3
+2026-12-29 | 239 | 3
 
 ## Validated build
 
