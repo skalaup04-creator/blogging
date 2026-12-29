@@ -39,7 +39,7 @@ Related reading emphasis — local relevance only
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-29 | 287 | 3
+2026-12-29 | 177 | 3
 
 ## Validated build
 
