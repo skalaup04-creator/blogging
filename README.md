@@ -1,4 +1,4 @@
-# ToolCurrent · 2026-12-29
+# ToolCurrent · 2026-12-30
 
 [Search performance](https://search.google.com/search-console/performance/search-analytics?resource_id=https://toolcurrent.skalaup.com/) · [Indexing](https://search.google.com/search-console/index?resource_id=https://toolcurrent.skalaup.com/)
 
@@ -6,9 +6,9 @@
 
 Headline overlap with our articles. These counts measure editorial coverage, not search demand.
 
-- techcrunch.com — ai (13), security (2), agents (2), export (1), cryptography (1), gemini (1), google (1), powered (1)
+- techcrunch.com — ai (13), google (2), agents (2), docs (1), go (1), different (1), security (1), export (1)
 
-- www.wired.com — review (5), phone (3), ai (2), two (1), pc (1), hard (1), getting (1), government (1)
+- www.wired.com — review (5), ai (3), free (2), google (2), phone (2), files (1), agents (1), privacy (1)
 
 - blog.google — google (6), ai (4), gemini (3), traffic (2), december (1), assistant (1), building (1), cloud (1)
 
@@ -16,15 +16,17 @@ Headline overlap with our articles. These counts measure editorial coverage, not
 
 Repeated publisher topics covered by one article
 
-- security → post-quantum-cryptography-2027
-
 - agents → dubai-ai-powered-government-2027
+
+- go → dubai-flying-taxis-2027
+
+- security → post-quantum-cryptography-2027
 
 - government → dubai-ai-powered-government-2027
 
 - traffic → dubai-smart-city-signals-maps-grid
 
-Related reading emphasis — local relevance only
+Related reading emphasis — ai, google, review, gemini, phone
 
 ## Source checks
 
@@ -41,6 +43,7 @@ Related reading emphasis — local relevance only
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
+2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
 
 ## Validated build
