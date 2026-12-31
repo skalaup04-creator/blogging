@@ -2099,90 +2099,168 @@
     "body": [
       [
         "intro",
-        "There are many tools that advertise free AI features. That does not mean that every function is free, that the usage allowance is unlimited, or that the service will keep the same pricing in the future. A careful comparison starts with the job you need the tool to perform."
+        "Choose a free AI tool by the file you need at the end. For a table you can edit in Google Sheets, try Gemini first. For a downloadable Excel workbook, start with Claude. If you need to check a list and paste a short answer into a message, try ChatGPT. Before you pay, see whether you can finish one small job, save the result and correct it on the free plan."
       ],
       [
         "h2",
-        "Define the task first"
+        "Free plan or free trial?"
       ],
       [
         "p",
-        "Are you writing summaries, creating graphics, coding, learning or making a spreadsheet? A specialized tool may be more useful than a general-purpose assistant for a narrow task. Write down the essential output and decide which advanced features you can live without."
+        "A free plan has no scheduled first payment. A trial can give you temporary access to paid features. Look for a renewal date, a price after the trial and the plan name in your account. If the only way to get your file is to start a trial or add a card, stop there. You haven’t proved the free plan can do the job."
+      ],
+      [
+        "p",
+        "One easy mistake is testing with a work account that already includes paid features. Check which plan you are using before you recommend the tool to a colleague with a personal account."
       ],
       [
         "h2",
-        "Check what free actually means"
-      ],
-      [
-        "p",
-        "Read the provider's current plan information. Check whether free usage is limited by daily requests, monthly credits, output resolution, watermarking or export formats. Look for whether a payment method is required to start a trial, and review cancellation terms before enrolling."
-      ],
-      [
-        "h2",
-        "Check privacy and acceptable use"
-      ],
-      [
-        "p",
-        "Find the provider's privacy information and data-use settings. If the work involves employer, customer or confidential material, confirm that your organization authorizes the tool for that kind of information. Do not upload a private document merely to test a free feature."
-      ],
-      [
-        "h2",
-        "Run the same test in each tool"
-      ],
-      [
-        "p",
-        "Choose a small, non-sensitive example. For a writing assistant, ask each tool to organize the same fictional brief. For a visual tool, try the same simple image description. Record how much editing you need, whether the output format is suitable and whether the result meets your requirements."
+        "What can you actually do for free?"
       ],
       [
         "table",
         [
           [
-            "Criterion",
-            "Question"
+            "Tool",
+            "Try it for",
+            "Check before relying on it"
           ],
           [
-            "Core features",
-            "Can it finish the task?"
+            "ChatGPT",
+            "Check a list for exceptions. Paste text or upload a file.",
+            "Uploads and data analysis have their own limits. Try pasting the rows if you only need a short check."
           ],
           [
-            "Free limits",
-            "Can the allowance cover normal usage?"
+            "Gemini",
+            "Turn a plain table into a Google Sheet.",
+            "Sign in and look for Export to Sheets below the table. Tables with images cannot use this option. Work account settings can affect what you see."
           ],
           [
-            "Export",
-            "Can I save an editable or reusable output?"
-          ],
-          [
-            "Privacy",
-            "Is the tool suitable for my data?"
-          ],
-          [
-            "Reliability",
-            "Does the result need extensive correction?"
+            "Claude",
+            "Create a downloadable Excel file with formulas.",
+            "Ask for an .xlsx file, then open it and inspect the formulas. Free usage limits can interrupt revisions."
           ]
         ]
       ],
       [
-        "h2",
-        "Avoid tool-hopping"
-      ],
-      [
         "p",
-        "A free service is not free in terms of time if you spend hours relearning the interface every week. Select one primary tool for a repeated task and keep a practical alternative. Store your own prompts and reusable files independently so a pricing or feature change does not disrupt your whole workflow."
+        "These starting points come from the providers’ documentation, not a speed or accuracy ranking. The tools overlap. If the one you already use passes the test below, there’s little reason to switch."
       ],
       [
         "h2",
-        "Be skeptical of extraordinary claims"
+        "A five-minute test: spot a delivery error"
       ],
       [
         "p",
-        "A tool promising flawless results, guaranteed income or unlimited premium usage deserves extra scrutiny. Check official documentation and independent evidence. Avoid entering payment information into unknown websites or sharing account credentials for supposedly exclusive access."
+        "A shop ordered 20 pieces and received 20. Can it close the order? Use this fictional delivery note in a new chat. It contains a mistake that a check of the grand total will miss."
+      ],
+      [
+        "code",
+        "Compare the order and delivery below by item code. Keep the codes exactly as written. Make a table with Code, Ordered, Received, Difference and Action. Difference = Received minus Ordered. Show totals and tell me whether I can close the order. Do not offset one item against another.\n\nOrder: P-01: 8; P-02: 6; P-03: 6.\nDelivery: P-03: 7; P-01: 8; P-02: 5."
       ],
       [
         "p",
-        "Make a choice based on real work rather than the number of features on a landing page. Revisit your evaluation when the provider changes its plan or when your own requirements change."
+        "Check the result against this answer key. The delivery lists the codes in a different order. A tool that compares the first row with the first row will flag the wrong item."
+      ],
+      [
+        "table",
+        [
+          [
+            "Code",
+            "Ordered",
+            "Received",
+            "Difference",
+            "Action"
+          ],
+          [
+            "P-01",
+            "8",
+            "8",
+            "0",
+            "Accept"
+          ],
+          [
+            "P-02",
+            "6",
+            "5",
+            "−1",
+            "Request one missing piece"
+          ],
+          [
+            "P-03",
+            "6",
+            "7",
+            "+1",
+            "Check the extra piece"
+          ],
+          [
+            "Total",
+            "20",
+            "20",
+            "0",
+            "Keep the order open"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "The correct answer is no. One extra P-03 cannot replace the missing P-02. A useful message to the supplier would be: “We’re one P-02 short and have one extra P-03. Can you arrange the exchange?”"
+      ],
+      [
+        "h2",
+        "Can you use the result outside the chat?"
+      ],
+      [
+        "p",
+        "If all you need is the supplier message, copy it into a blank note and check the two codes. That’s a complete test for a text-only task. There’s no need to buy spreadsheet features."
+      ],
+      [
+        "p",
+        "For a spreadsheet, ask for the file or export the table. Open it outside the chat. With Ordered in column B and Received in C, the first Difference cell should calculate =C2-B2 or its equivalent. If you get plain numbers instead, enter =C2-B2 in D2, fill down through D4 and use =SUM(D2:D4) in D5. Check that the totals for columns B and C are formulas, too."
+      ],
+      [
+        "p",
+        "Change the P-02 delivery from 5 to 6. Its difference should become 0, total received should become 21 and the overall difference should become +1. P-03 still needs attention. If the numbers stay fixed, you have a snapshot, not a reusable tracker."
+      ],
+      [
+        "h2",
+        "When is the free version enough?"
+      ],
+      [
+        "p",
+        "Keep a short record for each tool: did it find both discrepancies, could you save the output without a trial, and how many minutes did you spend fixing it? If you handle eight deliveries a week, three minutes of manual cleanup per delivery means 24 minutes a week. Compare that with the time it takes to reuse a spreadsheet you already have."
+      ],
+      [
+        "p",
+        "Repeat the test on a normal workday before committing to a workflow. A successful first export tells you nothing about whether you can finish the eighth one. Keep the sample fictional until you’ve checked the service’s privacy settings and your employer’s policy on sharing real orders."
+      ],
+      [
+        "sources",
+        [
+          [
+            "OpenAI: ChatGPT Free Tier FAQ",
+            "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+          ],
+          [
+            "Google: Gemini access and limits without a paid plan",
+            "https://support.google.com/gemini/answer/16275805?hl=en"
+          ],
+          [
+            "Google: export a Gemini table to Sheets",
+            "https://support.google.com/gemini/answer/14184041?hl=en"
+          ],
+          [
+            "Anthropic: creating and downloading files in Claude",
+            "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+          ],
+          [
+            "Anthropic: free Claude usage limits",
+            "https://support.claude.com/en/articles/8114491-get-started-with-claude"
+          ]
+        ]
       ]
     ],
-    "seo_title": "How to Choose a Free AI Tool"
+    "seo_title": "How to Choose a Free AI Tool: ChatGPT, Gemini or Claude?",
+    "modified": "2026-12-31"
   }
 ]
