@@ -1,5 +1,206 @@
 [
   {
+    "slug": "edit-instagram-reels-with-gemini",
+    "title": "How to edit Instagram Reels with Gemini: 3 prompts and a 10-second example",
+    "seo_title": "How to Edit Reels With Gemini: 3 Prompts and an Example",
+    "category": "AI workflows",
+    "color": "green",
+    "visual": "21 / VIDEO\nEDIT REELS WITH GEMINI",
+    "excerpt": "Turn your own clips into a vertical Reel with a timed shot list, captions and a voiceover. Use the same plan in a video editor if Gemini can’t export an MP4.",
+    "keywords": [
+      "edit Instagram Reels with Gemini",
+      "Gemini Task",
+      "video editing prompts"
+    ],
+    "body": [
+      [
+        "intro",
+        "A café sign looks sharp in a close-up. From across the street, sunlight hides half the name. Which shot would you put first? Open with the glare. Now the viewer has a reason to watch the next nine seconds."
+      ],
+      [
+        "p",
+        "You can use Gemini to plan the cuts, write captions and, when the right tools are available, assemble a video from your clips. Start by asking for a shot list. A clear edit plan is useful even if your account can’t produce a downloadable MP4."
+      ],
+      [
+        "h2",
+        "1. Start with three clips and one question"
+      ],
+      [
+        "p",
+        "For this example, film two sample signs with the same lettering, one glossy and one matte. Keep the camera position, exposure and light as consistent as possible. Capture a wide shot, a close-up of the reflection and a view of both finishes together. Ask one question: which sign can you read from the pavement?"
+      ],
+      [
+        "p",
+        "Use footage you own or have permission to edit. For style references, choose two short videos you’re allowed to upload. Google lists a standard combined video limit of five minutes per prompt, with higher limits on some plans. Trim long references rather than uploading an entire shoot."
+      ],
+      [
+        "p",
+        "In Gemini on the web, select Task below the prompt box and attach your clips. Google currently requires a personal account, age 18 or older and History turned on. Task availability varies by region. If you don’t see it, use a regular chat for the plan and finish in your usual editor."
+      ],
+      [
+        "h2",
+        "2. Check what Gemini can actually render"
+      ],
+      [
+        "p",
+        "Google describes trimming video and generating subtitles on Gemini’s remote computer. That doesn’t mean every session has the tools to export your particular project. Try this check before spending time on a full edit."
+      ],
+      [
+        "code",
+        "Check whether you can read my three clips, trim them, add captions and export a vertical MP4. Name the tools you can use now. Do not install anything, enable network access, upload files elsewhere or use paid services. If a step is unavailable, tell me which one and give me an edit plan instead."
+      ],
+      [
+        "p",
+        "For a simple cut, skip extra installations. FFmpeg can trim and join footage, a transcription tool such as Whisper can help with spoken captions, and Remotion is an option for animated titles. You can plan camera moves yourself, ease a zoom in your editor and leave out sound effects. If you need a still from Openverse, check the original source and save the license and credit."
+      ],
+      [
+        "p",
+        "If a trusted tool really is missing, review it before deciding whether to allow a download. On supported accounts, the control is under Settings → Task settings → Network access for remote computer. Google says tasks share that computer. Keep private material off it and download your work before switching access off: that step deletes files and tools stored there."
+      ],
+      [
+        "h2",
+        "3. Turn your references into editing notes"
+      ],
+      [
+        "p",
+        "Name the reference clips REF-A and REF-B. Label your own footage WIDE, DETAIL and PAIR. The distinction matters: your references are there to describe the rhythm, not to supply frames or audio."
+      ],
+      [
+        "code",
+        "Study REF-A and REF-B for pacing only. Describe the first visual change, typical shot length, caption position and use of pauses. Mark timing estimates as approximate. Give me five editing rules I can reuse as a plain text file called reel-style.md. Do not copy any footage, wording, artwork, voices or music. Use only WIDE, DETAIL and PAIR in the actual edit."
+      ],
+      [
+        "p",
+        "Save the notes locally. A useful rule sounds like “Hold the side-by-side view still for four seconds so viewers can read both signs.” A direction like “Make it cinematic” leaves the important decision open."
+      ],
+      [
+        "h2",
+        "4. Plan ten seconds around the voiceover"
+      ],
+      [
+        "p",
+        "Record a short narration on your phone or use a voice you’re authorized to use in Google AI Studio’s speech tool. Read the lines aloud once before editing. If the last sentence feels rushed, cut words rather than speeding up the voice."
+      ],
+      [
+        "table",
+        [
+          [
+            "Time",
+            "Picture",
+            "Voiceover and captions"
+          ],
+          [
+            "0–2 s",
+            "WIDE: open on the reflection.",
+            "Can you read this sign?"
+          ],
+          [
+            "2–6 s",
+            "DETAIL: show where the glare crosses the lettering.",
+            "Watch the light hide the café name."
+          ],
+          [
+            "6–10 s",
+            "PAIR: hold both samples still.",
+            "Same letters, two finishes. Which reads better?"
+          ]
+        ]
+      ],
+      [
+        "p",
+        "This is an illustrative shot list. If the actual footage shows no glare, change the script. Don’t add a fake reflection to prove a point. At 30 frames per second, the three shots take 60, 120 and 120 frames, for a total of 300."
+      ],
+      [
+        "h2",
+        "5. Ask for the cut, then check the export"
+      ],
+      [
+        "p",
+        "Attach the voiceover and paste the approved script alongside your editing notes. Keep the request in the same task so you can refer to the clips by name."
+      ],
+      [
+        "code",
+        "Use WIDE for 0–2 seconds, DETAIL for 2–6 and PAIR for 6–10. Keep both signs visible in the last shot. Use my narration and match the captions to the exact script. Place them clear of the lettering and the bottom controls. Show me the shot list and wait for approval. After approval, export a 1080 × 1920 MP4 at 30 fps if supported. Otherwise give me the cut times and caption text for my editor. Do not publish anything."
+      ],
+      [
+        "p",
+        "If you only get a plan, create a 9:16 project in a video editor, place the clips at 0, 2 and 6 seconds, and trim the end to 10 seconds. Add the recording, align the captions with the speech and check that the final frame still shows both samples."
+      ],
+      [
+        "h2",
+        "What to fix before posting"
+      ],
+      [
+        "table",
+        [
+          [
+            "Problem",
+            "Try one change"
+          ],
+          [
+            "The opening drags",
+            "Start on the reflection instead of the walk toward the sign."
+          ],
+          [
+            "The captions cover the example",
+            "Move the caption away from the lettering and check it in the Instagram preview."
+          ],
+          [
+            "The transcript changes a name",
+            "Correct the words from your script. Use the audio for timing."
+          ],
+          [
+            "The render stops",
+            "Try five seconds at 720 × 1280. If that fails, save the cut list and finish locally."
+          ],
+          [
+            "The voice is hard to hear",
+            "Mute effects and listen again on a phone speaker."
+          ]
+        ]
+      ],
+      [
+        "p",
+        "Play the exported file once on mute. Can you still see the problem and compare the two finishes? Now listen without watching. If the words describe a different moment, move the cut or rerecord that line. Save the MP4 and editing notes before closing the task."
+      ],
+      [
+        "p",
+        "Credit licensed assets as required. Use Instagram’s disclosure option for realistic AI-generated or digitally altered audio or photorealistic video where Meta requires it."
+      ],
+      [
+        "p",
+        "Source note: This guide builds on the workflow in Edit Reels with Gemini by @yash.starky. The café sign exercise and prompts are ToolCurrent examples, not a claim that we rendered this video in Gemini."
+      ],
+      [
+        "sources",
+        [
+          [
+            "Google: task eligibility and setup",
+            "https://support.google.com/gemini/answer/17094507?hl=en"
+          ],
+          [
+            "Google: video upload limits",
+            "https://support.google.com/gemini/answer/14903178?hl=en"
+          ],
+          [
+            "Google: remote computer, network access and file deletion",
+            "https://support.google.com/gemini/answer/18789153?hl=en"
+          ],
+          [
+            "Google: speech generation and AI Studio",
+            "https://aistudio.google.com/docs/speech-generation"
+          ],
+          [
+            "Meta: disclosure of digitally created audio and video",
+            "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/"
+          ]
+        ]
+      ]
+    ],
+    "date": "2026-12-31",
+    "minutes": 5
+  },
+  {
     "slug": "chatgpt-gemini-claude-project-brief",
     "title": "ChatGPT vs Gemini vs Claude for project briefs",
     "seo_title": "ChatGPT vs Gemini vs Claude for project briefs",

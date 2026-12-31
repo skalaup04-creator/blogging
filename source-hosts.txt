@@ -1,3 +1,5 @@
+about.fb.com
+aistudio.google.com
 blog.google
 csrc.nist.gov
 developer.android.com
