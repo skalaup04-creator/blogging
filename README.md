@@ -6,7 +6,7 @@
 
 Headline overlap with our articles. These counts measure editorial coverage, not search demand.
 
-- techcrunch.com — ai (13), google (2), agents (2), docs (1), go (1), different (1), security (1), export (1)
+- techcrunch.com — ai (13), google (2), up (1), list (1), projects (1), docs (1), go (1), different (1)
 
 - www.wired.com — review (6), ai (3), phone (3), air (2), tested (2), changed (1), work (1), finish (1)
 
@@ -21,8 +21,6 @@ Repeated publisher topics covered by one article
 - go → dubai-flying-taxis-2027
 
 - security → post-quantum-cryptography-2027
-
-- government → dubai-ai-powered-government-2027
 
 - air → dubai-flying-taxis-2027
 
@@ -47,7 +45,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-31 | 159 | 3
+2026-12-31 | 268 | 3
 2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
 
