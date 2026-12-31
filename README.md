@@ -47,7 +47,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-31 | 217 | 3
+2026-12-31 | 271 | 3
 2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
 
