@@ -34,7 +34,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 
 ## Source checks
 
-43 citations checked. Redirects and blocked HEAD requests require review.
+46 citations checked. Redirects and blocked HEAD requests require review.
 
 - Unconfirmed 301 https://www.adobe.com/products/firefly/
 
@@ -47,7 +47,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-31 | 129 | 3
+2026-12-31 | 101 | 3
 2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
 

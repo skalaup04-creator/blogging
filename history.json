@@ -147,7 +147,6 @@
    "claude": 1,
    "works": 1,
    "government": 2,
-   "run": 1,
    "show": 1,
    "up": 1,
    "changed": 1,
@@ -179,6 +178,7 @@
    "building": 1,
    "cloud": 1,
    "ask": 1,
+   "spot": 1,
    "research": 1,
    "helium": 1,
    "traffic": 2,
@@ -189,7 +189,7 @@
    "tools": 1
   },
   "feeds": 3,
-  "ms": 129,
+  "ms": 101,
   "focus": [
    "ai",
    "google",
