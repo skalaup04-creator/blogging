@@ -160,8 +160,8 @@
    "phone": 3,
    "code": 1,
    "files": 1,
-   "privacy": 1,
    "one": 1,
+   "privacy": 1,
    "free": 1,
    "two": 1,
    "pc": 1,
@@ -193,7 +193,7 @@
    "tools": 1
   },
   "feeds": 3,
-  "ms": 148,
+  "ms": 79,
   "focus": [
    "ai",
    "google",
