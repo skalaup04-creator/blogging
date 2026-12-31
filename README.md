@@ -8,9 +8,9 @@ Headline overlap with our articles. These counts measure editorial coverage, not
 
 - techcrunch.com — ai (13), google (2), up (1), list (1), projects (1), docs (1), go (1), different (1)
 
-- www.wired.com — review (6), ai (3), phone (3), air (2), tested (2), changed (1), work (1), finish (1)
+- www.wired.com — review (6), ai (3), phone (3), air (2), tested (2), changed (1), work (1), every (1)
 
-- blog.google — google (6), ai (4), gemini (3), traffic (2), december (1), assistant (1), building (1), cloud (1)
+- blog.google — google (6), ai (4), gemini (3), traffic (2), december (1), search (1), assistant (1), building (1)
 
 ## Coverage opportunities
 
@@ -32,7 +32,9 @@ Related reading emphasis — ai, google, review, gemini, phone
 
 ## Source checks
 
-51 citations checked. Redirects and blocked HEAD requests require review.
+54 citations checked. Redirects and blocked HEAD requests require review.
+
+- Potentially broken 404 https://u.ae/en/information-and-services/jobs/searching-for-a-job
 
 - Unconfirmed 301 https://www.adobe.com/products/firefly/
 
@@ -45,7 +47,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-31 | 79 | 3
+2026-12-31 | 217 | 3
 2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
 
@@ -53,7 +55,7 @@ Day | ms | feeds
 
 | Check | Result |
 |---|---:|
-| Reachable canonical pages | 32 |
+| Reachable canonical pages | 34 |
 | Orphans, missing fragments and broken internal links | 0 |
 | Largest HTML (KiB) | 31.2 |
 | Mobile portrait (KiB) | 55.9 |
