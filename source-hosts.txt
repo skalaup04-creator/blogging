@@ -5,11 +5,14 @@ csrc.nist.gov
 developer.android.com
 global.toyota
 help.openai.com
+jobs.skalaup.com
 learn.microsoft.com
+receipts.mohre.gov.ae
 standards.ieee.org
 support.claude.com
 support.google.com
 toolcurrent.skalaup.com
+u.ae
 www.adobe.com
 www.dewa.gov.ae
 www.digitaldubai.ae
