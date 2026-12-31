@@ -34,7 +34,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 
 ## Source checks
 
-46 citations checked. Redirects and blocked HEAD requests require review.
+51 citations checked. Redirects and blocked HEAD requests require review.
 
 - Unconfirmed 301 https://www.adobe.com/products/firefly/
 
@@ -47,7 +47,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
-2026-12-31 | 101 | 3
+2026-12-31 | 159 | 3
 2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
 
@@ -55,10 +55,10 @@ Day | ms | feeds
 
 | Check | Result |
 |---|---:|
-| Reachable canonical pages | 31 |
+| Reachable canonical pages | 32 |
 | Orphans, missing fragments and broken internal links | 0 |
-| Largest HTML (KiB) | 29.1 |
+| Largest HTML (KiB) | 31.2 |
 | Mobile portrait (KiB) | 55.9 |
-| Largest cover (KiB) | 61.4 |
+| Largest cover (KiB) | 113.7 |
 
 [Live deployment checks](https://github.com/skalaup04-creator/blogging/actions/workflows/seo.yml)

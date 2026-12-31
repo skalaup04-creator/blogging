@@ -160,6 +160,7 @@
    "phone": 3,
    "code": 1,
    "files": 1,
+   "one": 1,
    "privacy": 1,
    "free": 1,
    "two": 1,
@@ -179,8 +180,10 @@
    "cloud": 1,
    "ask": 1,
    "spot": 1,
+   "prompts": 1,
    "research": 1,
    "helium": 1,
+   "cut": 1,
    "traffic": 2,
    "project": 1,
    "introduced": 1,
@@ -189,7 +192,7 @@
    "tools": 1
   },
   "feeds": 3,
-  "ms": 101,
+  "ms": 159,
   "focus": [
    "ai",
    "google",
