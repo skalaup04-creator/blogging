@@ -13,7 +13,7 @@ base=args.base.rstrip('/')
 out=ROOT/args.output
 out.mkdir(parents=True,exist_ok=True)
 articles=json.loads((ROOT/'articles.json').read_text())
-from seo import ranker, sections, normalize
+from seo import ranker, sections, normalize, render_contextual
 normalize(articles)
 score=ranker(articles)
 categories=list(dict.fromkeys(a['category'] for a in articles))
@@ -63,8 +63,14 @@ for a in articles:
     related_articles=[x for x in articles if x!=a and x['category']==a['category']]
     related_articles.sort(key=lambda x:score(a,x),reverse=True)
     related=''.join(card(x) for x in related_articles[:3]) 
-    body=f'''<div class="shell article-shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><a href="./{category_paths[a['category']]}">{e(a['category'])}</a><span aria-hidden="true">/</span><span aria-current="page">Article</span></nav><article class="article"><header class="article-head"><div class="eyebrow">{e(a['category'])}</div><h1>{e(a['title'])}</h1><p class="article-desc">{e(a['excerpt'])}</p><div class="meta"><time datetime="{a['date']}">{date(a['date'])}</time><span>·</span>{a['minutes']} min read</div><p class="article-credit">{'By' if a.get('author')=='Salman Dawt' else 'Published by'} <a href="./author.html"><strong>Salman Dawt</strong></a> · <a href="./about.html">ToolCurrent editorial</a></p></header>{share_bar(a,base)}{cover(a)}<div class="prose">{sections(a,render_block)}{share_bar(a,base)}</div></article><section class="related"><h2>Keep reading</h2><div class="posts">{related}</div><p><a href="./{category_paths[a['category']]}">Explore all {e(a['category'])} articles →</a></p></section></div>'''
-    ld={'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['excerpt'],'datePublished':a['date'],'dateModified':a['date'],'author':({'@type':'Person','name':a['author'],'url':base+'/author.html'} if a.get('author') else {'@type':'Organization','name':'ToolCurrent','url':base+'/about.html'}),'publisher':org,'image':[cover_url(a)],'articleSection':a['category'],'keywords':a.get('keywords',[]),'mainEntityOfPage':base+'/'+fn}
+    updated=''
+    if a.get('modified'):
+        modified=a['modified']
+        updated=f'<span>·</span><time datetime="{e(modified)}">Updated {date(modified)}</time>'
+    render_article_block=render_contextual(a,render_block,{x['slug'] for x in articles},
+                                            {x['slug'] for x in related_articles[:3]})
+    body=f'''<div class="shell article-shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><a href="./{category_paths[a['category']]}">{e(a['category'])}</a><span aria-hidden="true">/</span><span aria-current="page">Article</span></nav><article class="article"><header class="article-head"><div class="eyebrow">{e(a['category'])}</div><h1>{e(a['title'])}</h1><p class="article-desc">{e(a['excerpt'])}</p><div class="meta"><time datetime="{a['date']}">{date(a['date'])}</time>{updated}<span>·</span>{a['minutes']} min read</div><p class="article-credit">{'By' if a.get('author')=='Salman Dawt' else 'Published by'} <a href="./author.html"><strong>Salman Dawt</strong></a> · <a href="./about.html">ToolCurrent editorial</a></p></header>{share_bar(a,base)}{cover(a)}<div class="prose">{sections(a,render_article_block)}{share_bar(a,base)}</div></article><section class="related"><h2>Keep reading</h2><div class="posts">{related}</div><p><a href="./{category_paths[a['category']]}">Explore all {e(a['category'])} articles →</a></p></section></div>'''
+    ld={'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['excerpt'],'datePublished':a['date'],'dateModified':a.get('modified') or a['date'],'author':({'@type':'Person','name':a['author'],'url':base+'/author.html'} if a.get('author') else {'@type':'Organization','name':'ToolCurrent','url':base+'/about.html'}),'publisher':org,'image':[cover_url(a)],'articleSection':a['category'],'keywords':a.get('keywords',[]),'mainEntityOfPage':base+'/'+fn}
     (out/fn).write_text(doc((a.get('seo_title') or a['title']).strip()+' | ToolCurrent',a['excerpt'],fn,body,{'@context':'https://schema.org','@graph':[{k:v for k,v in ld.items() if k!='@context'},crumbs([('Home',''),(a['category'],category_paths[a['category']]),(a['title'],fn)])]},cover_url(a),True),encoding='utf-8')
 category_descriptions={'AI workflows':'Practical AI prompts, research and project workflows with sources and useful examples.','Software guides':'Step-by-step tutorials for digital productivity tools, spreadsheets and documents.','Tool comparisons':'Evaluate software and AI tools with clear trade-offs, privacy considerations and pricing limitations.','Future tech':'Understand emerging networks, AI devices, security and energy technologies without hype.','Dubai Innovation':'Explore verified developments in Dubai’s AI-powered public services, electric air taxis, autonomous transport and emerging technology.'}
 for cat,fn in category_paths.items():

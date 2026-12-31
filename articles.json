@@ -1044,6 +1044,7 @@
     "title": "Wi-Fi 8 explained: why reliability could matter more than speed",
     "category": "Future tech",
     "date": "2026-12-26",
+    "modified": "2026-12-31",
     "minutes": 5,
     "color": "green",
     "visual": "08 / WIRELESS\nSTAY CONNECTED",
@@ -1074,6 +1075,10 @@
       [
         "p",
         "Wi-Fi 7 introduced tools that can expand performance, including wider channels and the ability to use multiple links. Wi-Fi 8 research focuses more heavily on how reliably the network behaves when coverage is imperfect, interference increases or users move between areas. The practical question is not just how quickly a laptop can download a file beside a router, but whether several people can use the network smoothly throughout a building."
+      ],
+      [
+        "p",
+        "The IEEE project includes a goal of cutting 95th-percentile wireless latency by 25% in at least one operating mode compared with Wi-Fi 7. The 95th percentile is the delay at or below which 95 out of 100 measurements fall. For example, if that threshold were 40 ms in a comparison test, a 25% reduction would bring it to 30 ms. This is an illustration of the engineering target, not a measured result or a guarantee of faster internet."
       ],
       [
         "table",
@@ -1117,6 +1122,10 @@
         "Use no-cost troubleshooting before buying new equipment: place your router in an open, central area, measure performance from the rooms you actually use and update its official firmware. Check whether slow service is caused by the internet connection itself rather than the wireless network. If you plan an office network, document coverage and usage patterns now. That evidence will help you decide whether a future upgrade solves a real problem."
       ],
       [
+        "p",
+        "Before spending on a new router, repeat the same video call beside your router and at your usual desk using the same device. Repeat during a busy period and note freezes, dropped calls and latency if the call app reports it. If possible, connect an Ethernet cable, turn off Wi-Fi and try the call again. A wired connection that also performs poorly points to a possible internet or service problem; a stable wired call with repeated wireless failures suggests investigating local coverage or interference first. Compare several sessions rather than relying on one speed test."
+      ],
+      [
         "sources",
         [
           [
@@ -1134,7 +1143,7 @@
         ]
       ]
     ],
-    "seo_title": "Wi-Fi 8 Explained: Reliability Over Speed"
+    "seo_title": "Wi-Fi 8 vs Wi-Fi 7: Reliability, Latency and Upgrades"
   },
   {
     "slug": "ai-smart-glasses-2027",

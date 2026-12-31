@@ -21,6 +21,37 @@ def ranker(articles):
                    for w in sorted(x&y))/math.sqrt(max(1,len(x)*len(y)))
     return score
 
+# Reviewed article-specific paths; no generic keyword stuffing or remote input.
+CONTEXTUAL_LINKS={
+    'gemini-to-google-docs': ('project brief', 'ai-workflow-project-checklist',
+        'For the planning step, see how to', 'turn a project brief into an actionable checklist'),
+    'ai-workflow-project-checklist': ('Describe the deliverable, audience, format and constraints',
+        'chatgpt-gemini-claude-project-brief', 'To choose an assistant for this task,',
+        'compare ChatGPT, Gemini and Claude for project briefs'),
+}
+
+def render_contextual(a, render, available_slugs, related_slugs):
+    """Wrap the block renderer with at most one reviewed in-body link per article."""
+    entry=CONTEXTUAL_LINKS.get(a['slug'])
+    if not entry:
+        return render
+    trigger, target, lead, anchor=entry
+    if target==a['slug'] or target not in available_slugs or target in related_slugs:
+        return render
+    # Respect existing explicit references, whether relative or absolute.
+    if re.search(r'(?<![a-zA-Z0-9_-])'+re.escape(target)+r'\.html(?![a-zA-Z0-9_-])',
+                 json.dumps(a['body'], ensure_ascii=False)):
+        return render
+    added=False
+    def contextual(block):
+        nonlocal added
+        markup=render(block)
+        if not added and block[0]=='p' and trigger.casefold() in block[1].casefold():
+            added=True
+            markup=markup[:-4]+f' {html.escape(lead)} <a href="./{html.escape(target)}.html">{html.escape(anchor)}</a>.</p>'
+        return markup
+    return contextual
+
 def sections(a,render):
     links=[]
     blocks=[]
