@@ -1,4 +1,4 @@
-# ToolCurrent · 2026-12-31
+# ToolCurrent · 2027-01-01
 
 [Search performance](https://search.google.com/search-console/performance/search-analytics?resource_id=https://toolcurrent.skalaup.com/) · [Indexing](https://search.google.com/search-console/index?resource_id=https://toolcurrent.skalaup.com/)
 
@@ -6,9 +6,9 @@
 
 Headline overlap with our articles. These counts measure editorial coverage, not search demand.
 
-- techcrunch.com — ai (13), google (2), up (1), list (1), projects (1), docs (1), go (1), different (1)
+- techcrunch.com — ai (13), google (2), if (1), up (1), list (1), projects (1), docs (1), go (1)
 
-- www.wired.com — review (6), ai (3), phone (3), air (2), tested (2), changed (1), work (1), every (1)
+- www.wired.com — codes (13), review (4), code (3), travel (2), google (2), tested (2), ai (2), case (1)
 
 - blog.google — google (6), ai (4), gemini (3), traffic (2), december (1), search (1), assistant (1), building (1)
 
@@ -16,19 +16,21 @@ Headline overlap with our articles. These counts measure editorial coverage, not
 
 Repeated publisher topics covered by one article
 
+- codes → highlight-duplicates-google-sheets
+
 - agents → dubai-ai-powered-government-2027
 
 - go → dubai-flying-taxis-2027
 
 - security → post-quantum-cryptography-2027
 
-- air → dubai-flying-taxis-2027
+- travel → dubai-flying-taxis-2027
 
 - tested → dubai-flying-taxis-2027
 
 - traffic → dubai-smart-city-signals-maps-grid
 
-Related reading emphasis — ai, google, review, gemini, phone
+Related reading emphasis — ai, google, review, gemini
 
 ## Source checks
 
@@ -38,8 +40,6 @@ Related reading emphasis — ai, google, review, gemini, phone
 
 - Unconfirmed 301 https://www.adobe.com/products/firefly/
 
-- Unconfirmed 403 https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2026/6/dewa-adopts-an-advanced-smart-system-to-enhance
-
 - Unconfirmed 403 https://www.dm.gov.ae/%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85-%D8%A7%D9%84%D8%B1%D9%82/
 
 ## Homepage download before build
@@ -47,6 +47,7 @@ Related reading emphasis — ai, google, review, gemini, phone
 Runner measurement, not Core Web Vitals.
 Day | ms | feeds
 ---|---:|---:
+2027-01-01 | 232 | 3
 2026-12-31 | 271 | 3
 2026-12-30 | 358 | 3
 2026-12-29 | 239 | 3
