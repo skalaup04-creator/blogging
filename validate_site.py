@@ -84,3 +84,31 @@ for image in (root/'covers').glob('*.jpg'):
  assert image.stat().st_size<180000,image
 assert (root/'salman-dawt-640.webp').stat().st_size<100000
 print('Sitemap, directives, metadata, image budgets, fragments and homepage reachability passed.')
+
+
+# Check shared metadata and AI discovery against actual canonical pages.
+import re
+from datetime import date
+article_source=json.loads((Path(__file__).parent/'articles.json').read_text())
+article_urls={base+a['slug']+'.html':a.get('modified') or a['date'] for a in article_source}
+for u,doc in docs.items():
+ props={a.get('property'):a.get('content','') for t,a in doc.tags if t=='meta'}
+ meta={a.get('name'):a.get('content','') for t,a in doc.tags if t=='meta'}
+ assert props['og:url']==u and props['og:title']==doc.title,u
+ assert props['og:description']==meta['description'],u
+ assert props['og:type']==('article' if u in article_urls else 'website'),u
+ assert meta['twitter:card']=='summary_large_image',u
+ assert meta['twitter:title']==props['og:title'] and meta['twitter:description']==props['og:description'] and meta['twitter:image']==props['og:image'],u
+ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+for entry in ET.parse(root/'sitemap.xml').getroot().findall('s:url',ns):
+ u=entry.findtext('s:loc',namespaces=ns)
+ last=entry.findtext('s:lastmod',namespaces=ns)
+ assert (last==date.fromisoformat(article_urls[u]).isoformat() if u in article_urls else last is None),u
+llms=(root/'llms.txt').read_text(encoding='utf-8')
+assert llms.startswith('# ToolCurrent\n\n> ') and 'Salman Dawt is a blogger' in llms
+links=re.findall(r'\]\((https://[^)]+)\)',llms)
+assert len(links)==len(set(links))
+assert set(links)==set(docs)|{base+'sitemap.xml',base+'feed.xml'},set(docs)-set(links)
+assert '<strong>Salman Dawt</strong><span>Blogger</span>' in (root/'index.html').read_text()
+assert '"jobTitle": "Blogger"' in (root/'author.html').read_text()
+print('Open Graph, X Cards, article sitemap dates, complete llms.txt links and Blogger designation passed.')

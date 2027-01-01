@@ -31,7 +31,7 @@ same_head
    push_branch seo-reports
  fi
 )
-for file in site/*.html site/{robots.txt,sitemap.xml,feed.xml}; do
+for file in site/*.html site/{robots.txt,sitemap.xml,feed.xml,llms.txt}; do
   name=$(basename "$file")
   [[ "$name" == google*.html ]] && continue
   [[ "$name" =~ ^[a-z0-9][-a-z0-9.]+$ && ! -L "$name" ]]
@@ -51,7 +51,7 @@ git revert --no-edit HEAD
 push_branch main
 echo 'Automatic deployment failed. Reverted the daily commit.' >> "$GITHUB_STEP_SUMMARY"
 publish
-for f in site/*.html site/{robots.txt,sitemap.xml,feed.xml}; do
+for f in site/*.html site/{robots.txt,sitemap.xml,feed.xml,llms.txt}; do
   name=$(basename "$f")
   if [[ -f "$name" ]]; then cp "$name" "$f"; else rm "$f"; fi
 done

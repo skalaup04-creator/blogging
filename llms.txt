@@ -1,0 +1,62 @@
+# ToolCurrent
+
+> Independent English-language journal covering practical AI, software, digital productivity, emerging technology, Dubai innovation and career opportunities.
+
+Salman Dawt is a blogger and founder. Articles include practical examples, source links and clear limitations.
+
+## About and editorial information
+
+- [Homepage](https://toolcurrent.skalaup.com/)
+- [Author: Salman Dawt](https://toolcurrent.skalaup.com/author.html)
+- [About ToolCurrent](https://toolcurrent.skalaup.com/about.html)
+- [Editorial policy](https://toolcurrent.skalaup.com/editorial.html)
+- [Privacy policy](https://toolcurrent.skalaup.com/privacy.html)
+- [Contact](https://toolcurrent.skalaup.com/contact.html)
+- [XML sitemap](https://toolcurrent.skalaup.com/sitemap.xml)
+- [RSS feed](https://toolcurrent.skalaup.com/feed.xml)
+
+## AI workflows
+
+- [AI workflows](https://toolcurrent.skalaup.com/ai-workflows.html): Practical AI prompts, research and project workflows with sources and useful examples.
+- [How to edit Instagram Reels with Gemini: 3 prompts and a 10-second example](https://toolcurrent.skalaup.com/edit-instagram-reels-with-gemini.html): Turn your own clips into a vertical Reel with a timed shot list, captions and a voiceover. Use the same plan in a video editor if Gemini can’t export an MP4.
+- [Free AI tools for designers and engineers](https://toolcurrent.skalaup.com/free-ai-tools-design-engineering.html): Work through a sample signage job with Adobe Firefly, ChatGPT and Claude, from a client concept to a checked quantity sheet.
+- [Gemini Helium explained: what Google’s new AI model means for everyday work](https://toolcurrent.skalaup.com/gemini-helium-ai-workflows.html): Google introduced Gemini Helium on December 18. Learn where it is rolling out, what its speed claims mean, and how to evaluate it on a real task.
+- [How to use Gemini Notebook to compare documents and verify the answers](https://toolcurrent.skalaup.com/gemini-notebook-verify-sources.html): Use source-based AI to compare two documents, trace answers to their evidence, and turn findings into an editable review note.
+- [Turn a messy project brief into an actionable checklist with AI](https://toolcurrent.skalaup.com/ai-workflow-project-checklist.html): A repeatable workflow for turning scattered requirements into clear deliverables, questions and review checkpoints.
+- [5 prompt patterns that make AI answers more useful](https://toolcurrent.skalaup.com/better-ai-prompts.html): Five practical patterns for clearer outputs, fewer assumptions and more effective everyday work.
+
+## Software guides
+
+- [Software guides](https://toolcurrent.skalaup.com/software-guides.html): Step-by-step tutorials for digital productivity tools, spreadsheets and documents.
+- [How to highlight duplicate values in Google Sheets without deleting rows](https://toolcurrent.skalaup.com/highlight-duplicates-google-sheets.html): Use a custom conditional formatting formula to flag repeated codes, ignore empty cells and review duplicates before making changes to your data.
+- [How to clean a messy CSV in Google Sheets without writing code](https://toolcurrent.skalaup.com/clean-messy-csv-google-sheets.html): A practical spreadsheet workflow for separating columns, trimming stray spaces and checking duplicates without losing the original data.
+- [How to move a Gemini response into Google Docs](https://toolcurrent.skalaup.com/gemini-to-google-docs.html): Keep AI-generated notes editable and turn a first draft into a document you can verify, revise and share.
+
+## Tool comparisons
+
+- [Tool comparisons](https://toolcurrent.skalaup.com/tool-comparisons.html): Evaluate software and AI tools with clear trade-offs, privacy considerations and pricing limitations.
+- [ChatGPT vs Gemini vs Claude for project briefs](https://toolcurrent.skalaup.com/chatgpt-gemini-claude-project-brief.html): Use a sample exhibition brief and a five-point answer key to choose an AI assistant for your team’s actual work.
+- [How to choose a free AI tool without getting trapped by subscriptions](https://toolcurrent.skalaup.com/choose-free-ai-tool.html): A simple evaluation framework to compare limits, privacy, export options and long-term usefulness.
+
+## Future tech
+
+- [Future tech](https://toolcurrent.skalaup.com/future-tech.html): Understand emerging networks, AI devices, security and energy technologies without hype.
+- [6G is taking shape: what to watch in 2027 and beyond](https://toolcurrent.skalaup.com/6g-imt-2030-what-to-expect.html): The next generation of mobile networks is moving through standards development. Here is what is confirmed, what remains a goal, and why 5G still matters.
+- [Wi-Fi 8 explained: why reliability could matter more than speed](https://toolcurrent.skalaup.com/wifi-8-reliability-next-generation.html): Wi-Fi 8 is being designed for more dependable connections. Learn how the emerging standard differs from Wi-Fi 7 and what to consider before upgrading.
+- [AI smart glasses in 2027: a practical guide to the next wearable interface](https://toolcurrent.skalaup.com/ai-smart-glasses-2027.html): AI-assisted eyewear is moving from demonstrations to consumer products. Understand audio glasses, display glasses and the trade-offs to watch.
+- [On-device AI: why your next phone or PC may need less cloud computing](https://toolcurrent.skalaup.com/on-device-ai-local-models.html): AI models are becoming practical on compatible local hardware. Learn the difference between local, cloud and hybrid AI and what to look for in 2027.
+- [Post-quantum cryptography: why digital security is changing before quantum computers arrive](https://toolcurrent.skalaup.com/post-quantum-cryptography-2027.html): New cryptography standards are moving from research into deployment. Understand why future quantum threats matter today and what organizations should monitor.
+- [Solid-state batteries: what needs to happen before the next EV breakthrough](https://toolcurrent.skalaup.com/solid-state-batteries-2027.html): Solid-state battery development is moving toward larger manufacturing trials. Here are the milestones worth following instead of unverified range promises.
+
+## Dubai Innovation
+
+- [Dubai Innovation](https://toolcurrent.skalaup.com/dubai-innovation.html): Explore verified developments in Dubai’s AI-powered public services, electric air taxis, autonomous transport and emerging technology.
+- [Dubai’s smart city in traffic, maps and power](https://toolcurrent.skalaup.com/dubai-smart-city-signals-maps-grid.html): Three Dubai infrastructure projects show how city teams use AI, digital twins and automation, and which outcomes residents can measure.
+- [Dubai flying taxis: the 10-minute airport journey taking shape for 2027](https://toolcurrent.skalaup.com/dubai-flying-taxis-2027.html): Dubai has tested electric air taxis between the airport and Dubai Marina. Explore the planned 2027 launch, vertiports, travel times and remaining approvals.
+- [How Dubai is building an AI-powered city: from digital services to AI agents](https://toolcurrent.skalaup.com/dubai-ai-powered-government-2027.html): Explore Dubai’s 2026 State of AI report, government AI agents, DubaiNow and what an AI-enabled city could mean for residents and businesses.
+- [Dubai driverless taxis: how robotaxis are changing the road to 2030](https://toolcurrent.skalaup.com/dubai-driverless-taxis-2030.html): Dubai’s robotaxis are already operating in selected areas. Learn how they work, what RTA has reported and what the 2030 target actually means.
+
+## Career & Opportunities
+
+- [Career & Opportunities](https://toolcurrent.skalaup.com/career-opportunities.html): Practical career guidance, UAE job-search resources and digital tools for preparing effective applications.
+- [Dubai Jobs 2027: Your Next Career Opportunity Starts Here](https://toolcurrent.skalaup.com/dubai-jobs-2027.html): Discover free UAE job-search resources, browse employer career pages and prepare targeted applications for your next career opportunity.
